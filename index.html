@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Georgia Probate Desk — plain-language help with Georgia probate court</title>
+<meta name="description" content="Plain-language guides to Georgia probate court: estates, Year's Support, guardianship and conservatorship of minors and adults, and duties after appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F8FA; --surface:#FFFFFF; --ink:#14213D; --muted:#4B5A70;
+  --pine:#14213D; --pine-soft:#E0E8F0; --pine-ink:#FFFFFF; --link:#3D5A80;
+  --marigold:#8F6516; --marigold-soft:#F6E7C8; --brass:#C08A2E; --rule:#D5DCE6;
+  --serif:"Newsreader", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0F1626; --surface:#162036; --ink:#E6ECF4; --muted:#A5B3C7;
+    --pine:#8FB0D9; --pine-soft:#1E2D4A; --pine-ink:#0F1626; --link:#9DBDE6;
+    --marigold:#E0B25A; --marigold-soft:#3A2E14; --brass:#C08A2E; --rule:#2A3A55;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0F1626; --surface:#162036; --ink:#E6ECF4; --muted:#A5B3C7;
+  --pine:#8FB0D9; --pine-soft:#1E2D4A; --pine-ink:#0F1626; --link:#9DBDE6;
+  --marigold:#E0B25A; --marigold-soft:#3A2E14; --brass:#C08A2E; --rule:#2A3A55;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--link);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:2px;border-radius:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,5.4vw,3.9rem)}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+h3{font-size:1.35rem}
+p{margin:0 0 1em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.narrow{max-width:70ch}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:.5em;font:600 .95rem var(--sans);padding:.75em 1.2em;border-radius:6px;border:1.5px solid var(--pine);background:var(--pine);color:var(--pine-ink);cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--pine)}
+a.btn{color:var(--pine-ink)}a.btn.ghost{color:var(--pine)}
+.btn:hover{filter:brightness(1.08)}
+
+/* header */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.seal{width:34px;height:34px;flex:none}
+.brand b{font-family:var(--serif);font-weight:600;font-size:1.3rem;letter-spacing:-.01em}
+nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:8px 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:.93rem;font-weight:500}
+nav.main a[aria-current="page"]{background:var(--pine-soft);color:var(--ink)}
+nav.main a:hover{background:var(--pine-soft)}
+.menu-btn{display:none;background:none;border:1.5px solid var(--rule);border-radius:6px;padding:8px 12px;font:600 .9rem var(--sans);color:var(--ink);cursor:pointer}
+@media (max-width:960px){
+  .menu-btn{display:block}
+  nav.main{display:none;position:absolute;left:0;right:0;top:64px;background:var(--paper);border-bottom:1px solid var(--rule);padding:8px 16px 16px}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column}
+}
+
+/* pages */
+.page{display:none}
+.page.active{display:block}
+section{padding:64px 0}
+.page-head{padding:56px 0 24px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+
+/* hero / situation picker */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:32px}}
+.hero .lede{font-size:1.15rem;color:var(--muted);max-width:46ch}
+.situations{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--rule)}
+.situations button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;width:100%;padding:16px 4px;border-bottom:1px solid var(--rule);cursor:pointer;font-family:var(--serif);font-size:1.28rem;line-height:1.3}
+.situations button small{display:block;font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:2px}
+.situations button .tick{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--rule);flex:none}
+.situations button[aria-pressed="true"]{color:var(--pine)}
+.situations button[aria-pressed="true"] .tick{background:var(--pine);border-color:var(--pine);box-shadow:inset 0 0 0 4px var(--surface)}
+.situations button:hover .tick{border-color:var(--pine)}
+.situations button:focus-visible{outline:3px solid var(--marigold);outline-offset:-3px}
+
+.roadmap{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:32px;min-height:420px}
+.roadmap .kicker{font-size:.9rem;color:var(--muted);margin-bottom:6px}
+.roadmap h2{font-size:1.9rem}
+.cite{font-size:.82rem;color:var(--muted)}
+ol.path{list-style:none;margin:24px 0 8px;padding:0;counter-reset:step}
+ol.path li{position:relative;padding:0 0 22px 48px;counter-increment:step}
+ol.path li::before{content:counter(step);position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;background:var(--pine-soft);color:var(--ink);font:600 .85rem/30px var(--sans);text-align:center}
+ol.path li::after{content:"";position:absolute;left:14.5px;top:32px;bottom:2px;width:1px;background:var(--rule)}
+ol.path li:last-child::after{display:none}
+ol.path b{display:block;font-weight:600}
+ol.path span{color:var(--muted);font-size:.95rem}
+.when{display:inline-block;margin-top:4px;font-size:.8rem;font-weight:600;color:var(--marigold);background:var(--marigold-soft);padding:2px 8px;border-radius:4px}
+.roadmap .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.empty-road{display:flex;flex-direction:column;justify-content:center;height:100%;min-height:356px;color:var(--muted)}
+.empty-road p{font-family:var(--serif);font-size:1.4rem;color:var(--ink);max-width:22ch}
+
+/* strip */
+.strip{background:var(--pine);color:var(--pine-ink);border-top:4px solid var(--brass)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding-top:44px;padding-bottom:44px}
+.strip h3{color:var(--pine-ink)}
+.strip p{opacity:.88;margin:0}
+.strip a{color:var(--pine-ink)}
+@media (max-width:800px){.strip .wrap{grid-template-columns:1fr;gap:24px}}
+
+/* matter index */
+.matters{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;border-top:1px solid var(--rule)}
+@media (max-width:760px){.matters{grid-template-columns:1fr}}
+.matter-link{display:block;padding:22px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.matter-link h3{margin-bottom:4px;color:var(--link)}
+.matter-link p{margin:0;color:var(--muted);font-size:.97rem}
+
+/* guide page */
+.guide-layout{display:grid;grid-template-columns:240px 1fr;gap:56px;padding:40px 0 72px}
+@media (max-width:860px){.guide-layout{grid-template-columns:1fr;gap:24px}}
+.guide-nav{position:sticky;top:96px;align-self:start}
+.guide-nav ul{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule)}
+.guide-nav a{display:block;padding:7px 14px;margin-left:-2px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-size:.93rem}
+.guide-nav a[aria-current="true"]{border-left-color:var(--pine);color:var(--ink);font-weight:600}
+@media (max-width:860px){.guide-nav{position:static}.guide-nav ul{display:flex;flex-wrap:wrap;gap:6px;border:0}.guide-nav a{border:1px solid var(--rule);border-radius:999px;margin:0;padding:5px 12px}.guide-nav a[aria-current="true"]{border-color:var(--pine);background:var(--pine-soft)}}
+.guide-body{max-width:72ch}
+.guide-body h2{margin-top:0}
+.guide-body h3{margin-top:2em}
+.who{background:var(--pine-soft);border-radius:8px;padding:18px 22px;margin:20px 0}
+.who p:last-child{margin:0}
+.forms-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+.forms-list li{padding:12px 0;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:16px}
+.forms-list li span:last-child{color:var(--muted);font-size:.9rem;text-align:right}
+details{border-bottom:1px solid var(--rule)}
+details summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-weight:400;font-size:1.3rem;line-height:1;color:var(--pine)}
+details[open] summary::after{content:"−"}
+details > div{padding:0 0 18px;color:var(--muted)}
+.faq-group{border-top:1px solid var(--rule);margin-bottom:40px}
+
+/* tools */
+.tool{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:28px;margin-bottom:28px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-weight:600;font-size:.92rem}
+.field .hint{font-size:.85rem;color:var(--muted)}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1.5px solid var(--rule);border-radius:6px;padding:10px 12px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--pine);outline:none;box-shadow:0 0 0 3px var(--pine-soft)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:640px){.row{grid-template-columns:1fr}}
+.deadlines{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid var(--rule)}
+.deadlines li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.deadlines time{font-weight:700;color:var(--marigold)}
+.deadlines li.past time{color:#B3261E}
+@media (max-width:560px){.deadlines li{grid-template-columns:1fr;gap:2px}}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;background:var(--pine-soft)}
+
+/* county */
+.county-card{margin-top:24px;padding-top:20px;border-top:1px solid var(--rule)}
+.dl{display:grid;grid-template-columns:180px 1fr;gap:8px 20px;margin:0}
+.dl dt{font-weight:600}
+.dl dd{margin:0;color:var(--muted)}
+@media (max-width:560px){.dl{grid-template-columns:1fr}}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+@media (max-width:860px){.news{grid-template-columns:1fr}}
+.news article{border-top:3px solid var(--brass);padding-top:16px}
+.news .date{font-size:.85rem;color:var(--muted)}
+.news h3{margin:.3em 0 .4em}
+
+.notice{background:var(--marigold-soft);border-left:4px solid var(--marigold);padding:14px 18px;border-radius:0 6px 6px 0;font-size:.95rem;margin:20px 0}
+.ok{background:var(--pine-soft);border-left:4px solid var(--pine);padding:14px 18px;border-radius:0 6px 6px 0;margin-top:16px}
+
+footer{border-top:1px solid var(--rule);padding:40px 0 48px;font-size:.88rem;color:var(--muted)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:6px}
+footer a{color:var(--muted)}
+
+@media (prefers-reduced-motion:no-preference){
+  .roadmap-inner{animation:settle .35s ease-out}
+  @keyframes settle{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#home" data-route="home">
+      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 29h18M13 27V17m4.7 10V17m4.6 10V17M27 27V17M10 16l10-6 10 6z" fill="none" stroke="var(--brass)" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <b>Georgia Probate Desk</b>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main">
+      <ul>
+        <li><a href="#guides" data-route="guides">Guides</a></li>
+        <li><a href="#tools" data-route="tools">Deadline tools</a></li>
+        <li><a href="#forms" data-route="forms">Forms</a></li>
+        <li><a href="#counties" data-route="counties">County courts</a></li>
+        <li><a href="#faq" data-route="faq">FAQ</a></li>
+        <li><a href="#news" data-route="news">News</a></li>
+        <li><a href="#attorney" data-route="attorney">Find an attorney</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<div class="page" id="page-home">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <h1>What's happening in your family?</h1>
+        <p class="lede">Georgia probate court handles estates, Year's Support, and the care of children and adults who can't manage on their own. Pick what fits and we'll show you the road from first filing to final discharge.</p>
+        <ul class="situations" id="situations"></ul>
+      </div>
+      <div class="roadmap" id="roadmap" aria-live="polite">
+        <div class="empty-road">
+          <p>Your step-by-step path will appear here.</p>
+          <span>Every guide follows the Georgia Probate Court Standard Forms and the Official Code of Georgia.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><h3>Know your deadlines</h3><p>Year's Support has a 24-month window. Inventories, creditor notices, and annual returns each run on their own clock. <a href="#tools" data-route="tools">Calculate yours</a>.</p></div>
+      <div><h3>Find your county's court</h3><p>All 159 Georgia counties have their own probate judge, filing fees, and local habits. <a href="#counties" data-route="counties">Look up your court</a>.</p></div>
+      <div><h3>Represent yourself, or don't</h3><p>Many uncontested matters are filed without a lawyer. When there's a fight, an asset question, or a will contest, <a href="#attorney" data-route="attorney">talk to a probate attorney</a>.</p></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Probate matters we cover</h2>
+      <p class="muted narrow">Each guide explains who can file, what the court needs, how long it takes, and what you owe the court after you're appointed.</p>
+      <div class="matters" id="matter-index"></div>
+    </div>
+  </section>
+</div>
+
+<!-- GUIDES -->
+<div class="page" id="page-guides">
+  <div class="wrap">
+    <div class="guide-layout">
+      <aside class="guide-nav" aria-label="Guides"><ul id="guide-nav"></ul></aside>
+      <article class="guide-body" id="guide-body"></article>
+    </div>
+  </div>
+</div>
+
+<!-- TOOLS -->
+<div class="page" id="page-tools">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Deadline tools</h1>
+      <p class="muted narrow">Enter a date and see the filing windows that follow from it. These are planning estimates based on Georgia statutes; your order of appointment or the court may set different dates, and the court's dates control.</p>
+    </div>
+    <section style="padding-top:32px">
+      <div class="tool">
+        <h2>After a death</h2>
+        <div class="row">
+          <div class="field"><label for="dod">Date of death</label><input type="date" id="dod"></div>
+          <div class="field"><label for="letters">Date letters were issued <span class="muted">(optional)</span></label><input type="date" id="letters"><span class="hint">The day the court appointed the executor or administrator.</span></div>
+        </div>
+        <ul class="deadlines" id="estate-deadlines"></ul>
+      </div>
+      <div class="tool">
+        <h2>After a guardianship or conservatorship appointment</h2>
+        <div class="row">
+          <div class="field"><label for="appt">Date of appointment</label><input type="date" id="appt"></div>
+          <div class="field"><label for="role">Your role</label>
+            <select id="role">
+              <option value="cons-adult">Conservator of an adult</option>
+              <option value="guard-adult">Guardian of an adult</option>
+              <option value="cons-minor">Conservator of a minor</option>
+              <option value="guard-minor">Guardian of a minor (permanent)</option>
+            </select>
+          </div>
+        </div>
+        <ul class="deadlines" id="fid-deadlines"></ul>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- FORMS -->
+<div class="page" id="page-forms">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Forms</h1>
+      <p class="muted narrow">Georgia probate courts use statewide standard forms adopted by the Council of Probate Court Judges. Choose your matter to see the filing packet you'll likely need, then download current versions from the official source.</p>
+    </div>
+    <section style="padding-top:32px">
+      <div class="field" style="max-width:420px"><label for="form-matter">Your matter</label><select id="form-matter"></select></div>
+      <div class="table-scroll"><table><thead><tr><th>Document</th><th>When it's filed</th><th>Who signs</th></tr></thead><tbody id="form-rows"></tbody></table></div>
+      <div class="notice">Download forms only from the Council of Probate Court Judges at <a href="https://www.gaprobate.gov" rel="noopener" target="_blank">gaprobate.gov</a>. Forms are revised periodically, and many courts reject outdated versions.</div>
+      <h2 style="margin-top:48px">Help completing your forms</h2>
+      <p class="narrow">Our guided form help walks you through each question in plain language, flags the attachments your county expects (death certificate, will original, consents, affidavits), and gives you a checklist to bring to the clerk's window.</p>
+      <a class="btn" href="#attorney" data-route="attorney">Request form help</a>
+    </section>
+  </div>
+</div>
+
+<!-- COUNTIES -->
+<div class="page" id="page-counties">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>County probate courts</h1>
+      <p class="muted narrow">File in the probate court of the county where the person who died lived, or where the minor or adult who needs protection lives or is found.</p>
+    </div>
+    <section style="padding-top:32px">
+      <div class="tool">
+        <div class="field" style="max-width:420px"><label for="county">County</label><select id="county"><option value="">Choose a county</option></select></div>
+        <div id="county-card"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="page" id="page-faq">
+  <div class="wrap">
+    <div class="page-head"><h1>Frequently asked questions</h1></div>
+    <section style="padding-top:32px" class="narrow" id="faq-body"></section>
+  </div>
+</div>
+
+<!-- NEWS -->
+<div class="page" id="page-news">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Probate news</h1>
+      <p class="muted narrow">Rulings, legislation, and court changes affecting Georgia families, cross-posted from Tar&amp;Feather.</p>
+    </div>
+    <section style="padding-top:32px"><div class="news">
+      <article><div class="date">Sample post</div><h3>What the latest Title 29 amendments mean for adult guardians</h3><p class="muted">A look at reporting and least-restrictive-alternative requirements and how probate judges are applying them.</p><a href="#news">Read the post</a></article>
+      <article><div class="date">Sample post</div><h3>Year's Support versus the will: who wins?</h3><p class="muted">Why a surviving spouse's Year's Support award can take priority over what the will says, and when it gets challenged.</p><a href="#news">Read the post</a></article>
+      <article><div class="date">Sample post</div><h3>When a probate judge removes an executor</h3><p class="muted">Common grounds for removal, how beneficiaries petition, and what happens to the estate next.</p><a href="#news">Read the post</a></article>
+    </div></section>
+  </div>
+</div>
+
+<!-- ATTORNEY -->
+<div class="page" id="page-attorney">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Find a probate attorney</h1>
+      <p class="muted narrow">Our directory of Georgia attorneys who handle probate, organized by county and matter type, is being built now. Online requests aren't open yet, and nothing entered below is sent.</p>
+    </div>
+    <section style="padding-top:32px">
+      <div class="tool" style="max-width:720px">
+        <div class="row">
+          <div class="field"><label for="a-name">Your name</label><input id="a-name" autocomplete="name"></div>
+          <div class="field"><label for="a-contact">Email or phone</label><input id="a-contact" autocomplete="email"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="a-county">County</label><select id="a-county"><option value="">Choose a county</option></select></div>
+          <div class="field"><label for="a-matter">Matter</label><select id="a-matter"></select></div>
+        </div>
+        <div class="field"><label for="a-contested">Does anyone disagree about what should happen?</label>
+          <select id="a-contested"><option>No, everyone agrees</option><option>Yes, there's a dispute</option><option>Not sure yet</option></select>
+        </div>
+        <div class="field"><label for="a-notes">Anything else we should know</label><textarea id="a-notes" rows="4"></textarea></div>
+        <button class="btn" id="a-submit" type="button">Send my request</button>
+        <div id="a-result" aria-live="polite"></div>
+        <p class="muted" style="font-size:.85rem;margin-top:16px">Georgia Probate Desk is not a law firm and does not give legal advice. Sending a request does not create an attorney-client relationship. Don't include confidential details until you've spoken with an attorney.</p>
+      </div>
+      <h2 style="margin-top:56px">Attorneys: join the directory</h2>
+      <p class="narrow">Listings are organized by county and matter type. Licensed Georgia attorneys who handle estates, Year's Support, guardianship, or conservatorship can request a listing.</p>
+      <a class="btn ghost" href="#attorney">Request a listing</a>
+    </section>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <p><b style="color:var(--ink)">Georgia Probate Desk</b></p>
+      <p>Legal information, not legal advice. Georgia Probate Desk is not a law firm. Using this site does not create an attorney-client relationship. Statutory references are to the Official Code of Georgia Annotated; confirm current law and local rules with the probate court or a Georgia attorney.</p>
+    </div>
+    <div><ul>
+      <li><a href="#guides" data-route="guides">Guides</a></li>
+      <li><a href="#tools" data-route="tools">Deadline tools</a></li>
+      <li><a href="#forms" data-route="forms">Forms</a></li>
+      <li><a href="#counties" data-route="counties">County courts</a></li>
+    </ul></div>
+    <div><ul>
+      <li><a href="#faq" data-route="faq">FAQ</a></li>
+      <li><a href="#news" data-route="news">News</a></li>
+      <li><a href="#attorney" data-route="attorney">Find an attorney</a></li>
+      <li><a href="https://www.gaprobate.gov" target="_blank" rel="noopener">Official standard forms</a></li>
+    </ul></div>
+  </div>
+</footer>
+
+<script>
+const MATTERS = {
+  estate:{
+    pick:"Someone died and their property needs to be handled", sub:"Wills, executors, administrators",
+    title:"Estates and wills", cite:"O.C.G.A. Title 53, Chapters 5–7",
+    who:"The executor named in the will, or, if there's no will, an heir or interested person asking to be administrator. If the estate has no debts and the heirs agree, a petition for an order that no administration is necessary may be enough.",
+    summary:"Probate gives someone legal authority to collect the person's assets, pay valid debts and taxes, and distribute what's left to the beneficiaries or heirs.",
+    steps:[
+      ["Gather the essentials","Original will (if any), certified death certificate, names and addresses of all heirs, and a rough list of assets and debts.","First weeks"],
+      ["Choose the right petition","Probate in common or solemn form if there's a will; letters of administration if there isn't; or no administration necessary for simple, debt-free estates.",null],
+      ["File in the county of residence","File with the probate court where the person lived. Pay the filing fee and serve or obtain consents from heirs.",null],
+      ["Notice period and hearing if contested","Heirs get notice and a chance to object. Uncontested petitions are often granted without a hearing.","About 10 days to several weeks"],
+      ["Receive letters","Letters testamentary or letters of administration prove your authority to banks and buyers.",null],
+      ["Publish notice to creditors","Publish once a week for four weeks in the county legal organ.","Within 60 days of letters"],
+      ["Inventory, returns, and debts","File the inventory and annual returns unless the will or heirs waived them. Pay valid claims in statutory priority.","Inventory within 6 months"],
+      ["Distribute and discharge","Distribute assets, get receipts, and petition for discharge to close your liability.","Often 9–18 months total"]
+    ],
+    forms:[["Petition to probate will (common or solemn form)","At the start","Executor"],["Petition for letters of administration","At the start, no will","Proposed administrator"],["Petition for order that no administration is necessary","At the start, debt-free estates","Heirs"],["Acknowledgment of service and assent","With the petition","Heirs and beneficiaries"],["Oath of personal representative","Before letters issue","Executor or administrator"],["Inventory and appraisement","Within 6 months unless waived","Personal representative"],["Annual return","Each year unless waived","Personal representative"],["Petition for discharge","At the end","Personal representative"]],
+    faq:[["Do I have to probate a will in Georgia?","A will isn't effective to pass title until it's probated, and anyone holding an original will must file it with the probate court. Assets that pass outside the will, like joint accounts and beneficiary-designated accounts, don't need probate."],["What's the difference between common form and solemn form?","Solemn form requires notice to all heirs and is conclusive once granted. Common form is faster but can be challenged for up to four years."]]
+  },
+  years:{
+    pick:"A spouse or minor children need support from the estate", sub:"Year's Support",
+    title:"Year's Support", cite:"O.C.G.A. § 53-3-1 et seq.",
+    who:"The surviving spouse, or minor children (through a guardian or next friend), of a Georgia resident who died. It can be filed whether or not there's a will.",
+    summary:"Year's Support sets aside property from the estate to support the surviving spouse and minor children for one year. It has priority over most debts and over gifts in the will, which makes it one of the most powerful tools in Georgia probate.",
+    steps:[
+      ["Confirm eligibility and assets","Identify the spouse and any minor children and the property to be set aside, such as the home, vehicles, and accounts.",null],
+      ["File the petition","File in the county where the person lived, listing the property requested and its value.","Within 24 months of death"],
+      ["Notice and publication","The court issues a citation; notice is published and sent to interested parties, including known creditors and heirs.","About 4 weeks of publication"],
+      ["Objections, if any","Anyone who objects files a caveat. A contested petition goes to a hearing on whether the amount is reasonable.",null],
+      ["Order setting aside Year's Support","The judge grants the award. Real estate awards are recorded in the deed records.","Often 6–10 weeks uncontested"]
+    ],
+    forms:[["Petition for Year's Support","At the start","Surviving spouse or children's representative"],["Schedule of property","With the petition","Petitioner"],["Notice of publication","After filing","Clerk issues"],["Order setting aside Year's Support","At the end","Judge"]],
+    faq:[["Can Year's Support override a will?","Yes. Property set aside as Year's Support passes to the spouse or children before the will's gifts, though beneficiaries can object to the amount."],["Is there a deadline?","Petitions must be filed within 24 months of the date of death."]]
+  },
+  "guard-minor":{
+    pick:"A child needs someone to care for them", sub:"Guardianship of a minor",
+    title:"Guardianship of a minor", cite:"O.C.G.A. Title 29, Chapter 2",
+    who:"A relative or other adult who will have custody and care of a child whose parents have died, consented, or can't care for the child. Parents can consent to a temporary guardianship.",
+    summary:"A guardian of a minor makes decisions about the child's care, schooling, and medical treatment. Guardianship covers the person, not the child's money; property over the statutory limit needs a conservator.",
+    steps:[
+      ["Choose temporary or permanent","Temporary guardianship works when parents consent and may later resume custody. Permanent guardianship is for when parents have died or their rights are otherwise addressed.",null],
+      ["File in the child's county","File where the child lives, with parental consent forms or notice to the parents.",null],
+      ["Notice and objections","Parents who didn't consent receive notice and can object, which leads to a hearing.","Objections typically within 10 days of service"],
+      ["Order and letters","The judge appoints the guardian based on the child's best interest and issues letters of guardianship.",null],
+      ["Ongoing reporting","Permanent guardians file annual reports on the child's wellbeing.","Each year"]
+    ],
+    forms:[["Petition for temporary guardianship of a minor","At the start","Proposed guardian"],["Parental consent","With the petition","Parents"],["Petition for permanent guardianship of a minor","At the start","Proposed guardian"],["Letters of guardianship","At appointment","Clerk issues"],["Annual guardian report","Each year","Guardian"]],
+    faq:[["Can a parent end a temporary guardianship?","A parent can petition to end it, and the court will generally do so unless the guardian objects and the court finds termination isn't in the child's best interest."]]
+  },
+  "cons-minor":{
+    pick:"A child is receiving money or property", sub:"Conservatorship of a minor",
+    title:"Conservatorship of a minor", cite:"O.C.G.A. Title 29, Chapter 3",
+    who:"A parent or other suitable adult when a minor receives property beyond what a natural guardian may handle without court supervision, such as an inheritance, insurance proceeds, or a settlement. In Georgia that limit is $15,000.",
+    summary:"A conservator manages the child's money under court supervision until age 18: posting bond, investing prudently, and reporting every year.",
+    steps:[
+      ["Confirm a conservator is needed","Check the amount and whether a custodial account (UTMA) or trust is an alternative.",null],
+      ["File the petition","File in the county where the minor lives, describing the property and its value.",null],
+      ["Post bond","Most conservators must be bonded in an amount set by the court.","Before letters issue"],
+      ["Inventory and asset plan","File an inventory and an asset management plan describing how the money will be invested and used.","Within 2 months of appointment"],
+      ["Annual returns","Account for every receipt and expense, with bank statements.","Within 60 days of each anniversary"],
+      ["Final return and discharge","When the minor turns 18, turn over the property and petition for discharge.",null]
+    ],
+    forms:[["Petition for appointment of conservator of a minor","At the start","Proposed conservator"],["Bond","Before letters","Conservator and surety"],["Inventory and asset management plan","Within 2 months","Conservator"],["Annual return","Each year","Conservator"],["Petition for discharge","At majority","Conservator"]],
+    faq:[["Can I spend the child's money on their needs?","Only under the approved asset management plan or with court approval, and parents generally keep their duty to support the child."]]
+  },
+  "guard-adult":{
+    pick:"An adult can no longer make safe decisions", sub:"Guardianship of an adult",
+    title:"Guardianship of an adult", cite:"O.C.G.A. Title 29, Chapter 4",
+    who:"A family member or other interested person when an adult lacks sufficient capacity to make or communicate significant responsible decisions about their health or safety. The petition must be supported by a second petitioner or by an evaluation affidavit.",
+    summary:"An adult guardian makes personal decisions such as where the person lives and what medical care they receive. Courts must consider less restrictive alternatives, like powers of attorney or advance directives, first.",
+    steps:[
+      ["Consider alternatives","Durable power of attorney, healthcare directive, or supported decision-making may avoid a guardianship.",null],
+      ["File the petition","Two petitioners, or one petitioner plus an affidavit from a physician, psychologist, or licensed clinical social worker.",null],
+      ["Court review and evaluation","The judge reviews the petition, appoints counsel for the proposed ward, and orders an independent evaluation if it proceeds.","Usually within days of filing"],
+      ["Hearing","The proposed ward has the right to attend, be represented, and contest. The court decides capacity and the scope of the guardianship.","Often within 30–60 days"],
+      ["Order, oath, and letters","The guardian takes an oath and receives letters describing exactly what powers they hold.",null],
+      ["Personal status reports","Report on the ward's health, living situation, and care plan.","Within 60 days of appointment, then yearly"]
+    ],
+    forms:[["Petition for appointment of guardian of an adult","At the start","Petitioner(s)"],["Evaluation affidavit","With a single-petitioner filing","Physician, psychologist, or LCSW"],["Petition for emergency guardian","Imminent risk only","Petitioner"],["Guardian's personal status report","After appointment and yearly","Guardian"]],
+    faq:[["Is there an emergency option?","Yes. When there's an immediate and substantial risk of death or serious harm, the court can appoint an emergency guardian for a short period with limited powers."],["Can a guardianship be limited?","Yes, and Georgia law favors limited guardianships that leave the ward every right they can still exercise."]]
+  },
+  "cons-adult":{
+    pick:"An adult can no longer manage their money or property", sub:"Conservatorship of an adult",
+    title:"Conservatorship of an adult", cite:"O.C.G.A. Title 29, Chapter 5",
+    who:"A family member or other interested person when an adult can't make or communicate significant responsible decisions about managing their property. Often filed together with a guardianship petition.",
+    summary:"A conservator manages the ward's income, accounts, and property under court supervision, with bond, an asset management plan, and annual accountings.",
+    steps:[
+      ["Consider alternatives","A financial power of attorney, trust, or representative payee may be enough.",null],
+      ["File the petition","Same support requirements as adult guardianship: two petitioners or an evaluation affidavit.",null],
+      ["Evaluation and hearing","Counsel is appointed for the proposed ward, an evaluation is ordered, and a hearing follows.","Often within 30–60 days"],
+      ["Bond and letters","Post bond and take the oath before letters issue.",null],
+      ["Inventory and asset management plan","List every asset and explain how you'll manage income and expenses.","Within 2 months of appointment"],
+      ["Annual returns","Account for every transaction with supporting statements.","Within 60 days of each anniversary"]
+    ],
+    forms:[["Petition for appointment of conservator of an adult","At the start","Petitioner(s)"],["Evaluation affidavit","With a single-petitioner filing","Physician, psychologist, or LCSW"],["Bond","Before letters","Conservator and surety"],["Inventory and asset management plan","Within 2 months","Conservator"],["Annual return","Each year","Conservator"]],
+    faq:[["Can a conservator sell the ward's house?","Not without court permission. Selling real estate requires a petition for leave to sell and court approval."]]
+  },
+  post:{
+    pick:"I've already been appointed and need to stay compliant", sub:"After appointment",
+    title:"After appointment", cite:"O.C.G.A. Titles 29 and 53",
+    who:"Executors, administrators, guardians, and conservators who already have letters from a Georgia probate court.",
+    summary:"Appointment is the beginning. Most problems with probate judges come from missed returns, mixed-up money, and unapproved sales. This guide covers the duties that run until you're discharged.",
+    steps:[
+      ["Open a separate account","Never mix estate or ward funds with your own. Title the account in your fiduciary capacity.","Immediately"],
+      ["Calendar every report","Inventory, asset plan, personal status reports, and annual returns each have their own deadline.","See the deadline tools"],
+      ["Keep receipts for everything","Every dollar in and out must be documented for your annual return.",null],
+      ["Get permission before big moves","Selling real estate, making gifts, changing the ward's residence, or paying yourself often needs court approval.",null],
+      ["Respond to court notices quickly","Missed returns lead to show-cause orders and can lead to removal and liability on your bond.",null],
+      ["Close it properly","File a final return and petition for discharge so your responsibility formally ends.","At the end"]
+    ],
+    forms:[["Annual return (estate, conservatorship)","Each year","Fiduciary"],["Personal status report (guardianship)","Each year","Guardian"],["Petition for leave to sell property","Before any sale","Fiduciary"],["Petition to resign or for successor","As needed","Fiduciary"],["Petition for discharge","At the end","Fiduciary"]],
+    faq:[["What happens if I miss an annual return?","The court typically issues a citation or show-cause order. Continued failure can lead to removal, contempt, and claims against your bond."]]
+  }
+};
+const ORDER=["estate","years","guard-minor","cons-minor","guard-adult","cons-adult","post"];
+const COUNTIES="Appling,Atkinson,Bacon,Baker,Baldwin,Banks,Barrow,Bartow,Ben Hill,Berrien,Bibb,Bleckley,Brantley,Brooks,Bryan,Bulloch,Burke,Butts,Calhoun,Camden,Candler,Carroll,Catoosa,Charlton,Chatham,Chattahoochee,Chattooga,Cherokee,Clarke,Clay,Clayton,Clinch,Cobb,Coffee,Colquitt,Columbia,Cook,Coweta,Crawford,Crisp,Dade,Dawson,Decatur,DeKalb,Dodge,Dooly,Dougherty,Douglas,Early,Echols,Effingham,Elbert,Emanuel,Evans,Fannin,Fayette,Floyd,Forsyth,Franklin,Fulton,Gilmer,Glascock,Glynn,Gordon,Grady,Greene,Gwinnett,Habersham,Hall,Hancock,Haralson,Harris,Hart,Heard,Henry,Houston,Irwin,Jackson,Jasper,Jeff Davis,Jefferson,Jenkins,Johnson,Jones,Lamar,Lanier,Laurens,Lee,Liberty,Lincoln,Long,Lowndes,Lumpkin,McDuffie,McIntosh,Macon,Madison,Marion,Meriwether,Miller,Mitchell,Monroe,Montgomery,Morgan,Murray,Muscogee,Newton,Oconee,Oglethorpe,Paulding,Peach,Pickens,Pierce,Pike,Polk,Pulaski,Putnam,Quitman,Rabun,Randolph,Richmond,Rockdale,Schley,Screven,Seminole,Spalding,Stephens,Stewart,Sumter,Talbot,Taliaferro,Tattnall,Taylor,Telfair,Terrell,Thomas,Tift,Toombs,Towns,Treutlen,Troup,Turner,Twiggs,Union,Upson,Walker,Walton,Ware,Warren,Washington,Wayne,Webster,Wheeler,White,Whitfield,Wilcox,Wilkes,Wilkinson,Worth".split(",");
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let currentGuide="estate";
+
+/* home picker */
+const sit=$("#situations");
+ORDER.forEach(k=>{const m=MATTERS[k];const li=document.createElement("li");
+  li.innerHTML=`<button type="button" aria-pressed="false" data-k="${k}"><span>${esc(m.pick)}<small>${esc(m.sub)}</small></span><span class="tick"></span></button>`;sit.appendChild(li);});
+sit.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  sit.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));showRoad(b.dataset.k);
+  if(window.innerWidth<900)$("#roadmap").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});});
+function pathHTML(m){return `<ol class="path">${m.steps.map(s=>`<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span>${s[2]?`<br><span class="when">${esc(s[2])}</span>`:""}</li>`).join("")}</ol>`;}
+function showRoad(k){const m=MATTERS[k];
+  $("#roadmap").innerHTML=`<div class="roadmap-inner"><div class="kicker">${esc(m.sub)}</div><h2>${esc(m.title)}</h2><p class="cite">${esc(m.cite)}</p>${pathHTML(m)}<div class="actions"><a class="btn" href="#guides/${k}">Read the full guide</a><a class="btn ghost" href="#attorney/${k}">Get help with this</a></div></div>`;}
+
+/* matter index */
+$("#matter-index").innerHTML=ORDER.map(k=>{const m=MATTERS[k];return `<a class="matter-link" href="#guides/${k}"><h3>${esc(m.title)}</h3><p>${esc(m.summary.split(". ")[0])}.</p></a>`}).join("");
+
+/* guide page */
+$("#guide-nav").innerHTML=ORDER.map(k=>`<li><a href="#guides/${k}" data-g="${k}">${esc(MATTERS[k].title)}</a></li>`).join("");
+function renderGuide(k){if(!MATTERS[k])k="estate";currentGuide=k;const m=MATTERS[k];
+  document.querySelectorAll("#guide-nav a").forEach(a=>a.setAttribute("aria-current",a.dataset.g===k));
+  $("#guide-body").innerHTML=`<h1 style="font-size:clamp(2rem,4vw,2.9rem)">${esc(m.title)}</h1><p class="cite">${esc(m.cite)}</p><p style="font-size:1.1rem">${esc(m.summary)}</p>
+  <div class="who"><p><b>Who files</b></p><p>${esc(m.who)}</p></div>
+  <h3>The roadmap</h3>${pathHTML(m)}
+  <h3>Documents you'll likely need</h3><ul class="forms-list">${m.forms.map(f=>`<li><span>${esc(f[0])}</span><span>${esc(f[1])}</span></li>`).join("")}</ul>
+  <p style="margin-top:12px"><a href="#forms/${k}">See who signs each form and where to download it</a></p>
+  <h3>Common questions</h3><div class="faq-group">${m.faq.map(q=>`<details><summary>${esc(q[0])}</summary><div>${esc(q[1])}</div></details>`).join("")}</div>
+  <div class="notice">This guide is general information about Georgia law. Your county's probate court may have local requirements, and contested matters move on a different timeline.</div>
+  <a class="btn" href="#attorney/${k}">Get help with ${esc(m.title.toLowerCase())}</a>`;}
+
+/* forms */
+const fm=$("#form-matter"), am=$("#a-matter");
+ORDER.forEach(k=>{fm.add(new Option(MATTERS[k].title,k));am.add(new Option(MATTERS[k].title,k));});
+am.add(new Option("Will contest or estate dispute","dispute"));am.add(new Option("Not sure","unsure"));
+function renderForms(){const m=MATTERS[fm.value];$("#form-rows").innerHTML=m.forms.map(f=>`<tr><td>${esc(f[0])}</td><td>${esc(f[1])}</td><td>${esc(f[2])}</td></tr>`).join("");}
+fm.addEventListener("change",renderForms);
+
+/* counties */
+[$("#county"),$("#a-county")].forEach(sel=>COUNTIES.forEach(c=>sel.add(new Option(c+" County",c))));
+$("#county").addEventListener("change",e=>{const c=e.target.value;if(!c){$("#county-card").innerHTML="";return;}
+  $("#county-card").innerHTML=`<div class="county-card"><h2>${esc(c)} County Probate Court</h2>
+  <dl class="dl"><dt>Address</dt><dd>Listing coming soon</dd><dt>Phone</dt><dd>Listing coming soon</dd><dt>Filing</dt><dd>Check whether the court accepts e-filing or in-person filing only</dd><dt>Fees</dt><dd>Set by statute; confirm the current schedule with the clerk</dd><dt>Legal organ</dt><dd>The newspaper where estate notices are published</dd></dl>
+  <p style="margin-top:20px"><a class="btn ghost" href="#attorney">Find an attorney in ${esc(c)} County</a></p></div>`;});
+
+/* deadline tools */
+const fmt=d=>d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
+const addM=(d,n)=>{const x=new Date(d);x.setMonth(x.getMonth()+n);return x};
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const parse=v=>v?new Date(v+"T12:00:00"):null;
+function list(el,items,empty){const today=new Date();el.innerHTML=items.length?items.map(([d,t,n])=>`<li class="${d<today?"past":""}"><time>${fmt(d)}</time><div><b>${esc(t)}</b><br><span class="muted">${esc(n)}${d<today?" This date has passed.":""}</span></div></li>`).join(""):`<li><span></span><span class="muted">${esc(empty)}</span></li>`;}
+function estate(){const dod=parse($("#dod").value),L=parse($("#letters").value),it=[];
+  if(dod)it.push([addM(dod,24),"Last day to petition for Year's Support","O.C.G.A. § 53-3-5. Filed by the surviving spouse or for minor children."]);
+  if(L){const pub=addD(L,60);it.push([pub,"Publish notice to creditors by","Once a week for four weeks, starting within 60 days of letters."]);
+    it.push([addD(pub,21+90),"Approximate end of creditor claim period","Three months after the last publication, assuming the first run starts on this date."]);
+    it.push([addM(L,6),"Inventory due","Unless waived by the will or by the heirs."]);
+    it.push([addD(addM(L,12),60),"First annual return due","Within 60 days after the first anniversary, unless waived."]);}
+  list($("#estate-deadlines"),it,"Enter the date of death to begin.");}
+function fid(){const a=parse($("#appt").value),r=$("#role").value,it=[];
+  if(a){if(r.startsWith("cons")){it.push([addM(a,2),"Inventory and asset management plan due","Within two months of appointment."]);it.push([addD(addM(a,12),60),"First annual return due","Within 60 days after the anniversary of appointment, with statements."]);}
+    if(r==="guard-adult"){it.push([addD(a,60),"Initial personal status report due","Health, residence, and care plan for the ward."]);it.push([addD(addM(a,12),60),"Annual personal status report due","Repeats every year."]);}
+    if(r==="guard-minor"){it.push([addD(addM(a,12),60),"Annual guardian report due","Report on the child's welfare; confirm the exact date in your order."]);}}
+  list($("#fid-deadlines"),it,"Enter your appointment date to begin.");}
+["#dod","#letters"].forEach(s=>$(s).addEventListener("input",estate));
+["#appt","#role"].forEach(s=>$(s).addEventListener("input",fid));
+estate();fid();
+
+/* FAQ page */
+const general=[["Which county do I file in?","For an estate, the county where the person lived when they died. For a guardianship or conservatorship, generally the county where the minor or adult lives or is found."],["Do I need a lawyer for probate in Georgia?","Not always. Individuals can file uncontested petitions themselves, though many courts recommend counsel, and a lawyer is strongly advised when there's a dispute, real estate, a business, or tax exposure."],["How long does probate take in Georgia?","Simple, uncontested estates often wrap up in 9 to 18 months, largely because of the creditor period. Contested matters can take much longer."],["What does the probate court cost?","Filing fees are set by state statute and vary by matter type. Add publication costs, certified copies, and bond premiums where required."]];
+$("#faq-body").innerHTML=`<h2>General</h2><div class="faq-group">${general.map(q=>`<details><summary>${esc(q[0])}</summary><div>${esc(q[1])}</div></details>`).join("")}</div>`+
+  ORDER.map(k=>`<h2>${esc(MATTERS[k].title)}</h2><div class="faq-group">${MATTERS[k].faq.map(q=>`<details><summary>${esc(q[0])}</summary><div>${esc(q[1])}</div></details>`).join("")}</div>`).join("");
+
+/* attorney request: not connected to a form service yet, so nothing is sent */
+$("#a-submit").addEventListener("click",()=>{
+  $("#a-result").innerHTML=`<div class="notice"><b>Online requests aren't open yet.</b> Nothing you entered was sent or saved. Check back soon, or use the guides and county pages in the meantime.</div>`;});
+
+/* routing */
+function route(){const h=(location.hash||"#home").slice(1).split("/");let p=h[0]||"home";
+  if(!document.getElementById("page-"+p))p="home";
+  document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id==="page-"+p));
+  document.querySelectorAll("nav.main a").forEach(a=>{if(a.dataset.route===p)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  if(p==="guides")renderGuide(h[1]||currentGuide);
+  if(p==="forms"){if(h[1]&&MATTERS[h[1]])fm.value=h[1];renderForms();}
+  if(p==="attorney"&&h[1]&&MATTERS[h[1]])am.value=h[1];
+  $("#mainnav").classList.remove("open");$(".menu-btn").setAttribute("aria-expanded","false");
+  window.scrollTo(0,0);}
+window.addEventListener("hashchange",route);
+$(".menu-btn").addEventListener("click",e=>{const o=$("#mainnav").classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",o);});
+route();
+</script>
+</body>
+</html>
