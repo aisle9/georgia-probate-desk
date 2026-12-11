@@ -772,7 +772,9 @@
   "population_source": "https://en.wikipedia.org/wiki/List_of_counties_in_Georgia",
   "status": "Research in progress",
   "legal_organ": "The News Observer (Vienna) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
-  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf",
+  "notes": "Not listed in the Council of Probate Court Judges directory when checked. Dooly County's main courthouse is at 105 W Cotton St, Vienna, GA 31092, phone (229) 268-4228 (per the county website); ask for the probate court.",
+  "court_info_source": "https://doolycountyga.gov/contact"
  },
  {
   "county": "Dougherty",
