@@ -9,6 +9,14 @@ Static site served by GitHub Pages from the `main` branch root.
 - `404.html` sends stray links back to the home page.
 - `CNAME` (added when a custom domain is set) holds the domain name.
 
+## Brand and design system
+
+- Guidelines: `brand/GUIDELINES.md` (live reference at `/brand/`). Design system "Pine & Clay" replaced the "Courthouse Slate" theme on 2026-12-11.
+- Tokens: `assets/css/tokens.css` holds every color, font, spacing and radius value; `index.html`, `404.html` and `brand/index.html` load it. Change values there, not in page CSS.
+- Fonts are self-hosted in `assets/fonts/` (Fraunces and Atkinson Hyperlegible Next, SIL OFL). No Google Fonts requests.
+- Logos, icons and PNGs in `brand/`; `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` and `site.webmanifest` at the root. Rebuild with `python3 scripts/build_brand.py` then `node scripts/render_brand_png.js` (see the guidelines).
+- The brand must never look like a court, government site or law firm: no seals, gavels, columns or courthouses.
+
 ## County probate courts (`#counties`)
 
 - `data/counties.json` holds one record per county (all 159): county seat, population, probate judge, chief clerk, phone, court website, sources and the date checked. Fields not yet researched (e-filing, legal organ, address, hours) are left out of a record, and the site shows "Not yet verified" for them.
