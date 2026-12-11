@@ -9,6 +9,17 @@ Static site served by GitHub Pages from the `main` branch root.
 - `404.html` sends stray links back to the home page.
 - `CNAME` (added when a custom domain is set) holds the domain name.
 
+## County probate courts (`#counties`)
+
+- `data/counties.json` holds one record per county (all 159): county seat, population, probate judge, chief clerk, phone, court website, sources and the date checked. Fields not yet researched (e-filing, legal organ, address, hours) are left out of a record, and the site shows "Not yet verified" for them.
+- `data/counties.js` is generated from the research notes by `python3 scripts/build_counties.py research/pop.txt research/council.txt [research/extra.json]`. Do not edit it by hand.
+- `research/council.txt` is copied from the Council of Probate Court Judges directory (https://gaprobate.gov/probate-courts-directory/, one detail page per court). `research/pop.txt` is county seat and population from https://en.wikipedia.org/wiki/List_of_counties_in_Georgia (Census Bureau figures).
+- Each county has a deep link: `#counties/fulton`, `#counties/ben-hill`.
+
+## About and legal (`#legal`)
+
+Disclaimer, form tool terms, directory disclosure and privacy notes. Georgia Probate Forms is an independent publishing business; the site never presents its publisher as an attorney. The attorney directory is browse-only until listings open: users choose attorneys themselves, there is no matching and no per-lead fee.
+
 Legal information, not legal advice. Georgia Probate Forms is not a law firm.
 
 ## Form tool (`#prepare`)

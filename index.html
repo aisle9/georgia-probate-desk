@@ -181,6 +181,15 @@ th{font-weight:600;background:var(--pine-soft)}
 .dl dt{font-weight:600}
 .dl dd{margin:0;color:var(--muted)}
 @media (max-width:560px){.dl{grid-template-columns:1fr}}
+.county-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:.95rem}
+.county-grid a{text-decoration:none}
+.county-grid a:hover{text-decoration:underline}
+.county-grid .pend{color:var(--muted);font-size:.8rem}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:2px 8px;border-radius:99px;background:var(--pine-soft);color:var(--ink)}
+.badge.warn{background:#f6e7c8}
+.county-card .src{font-size:.85rem;color:var(--muted);margin-top:16px}
+.legal h2{margin-top:40px}
+.legal h3{margin-top:24px;font-size:1.05rem}
 
 /* news */
 .news{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
@@ -406,13 +415,17 @@ footer a{color:var(--muted)}
   <div class="wrap">
     <div class="page-head">
       <h1>County probate courts</h1>
-      <p class="muted narrow">File in the probate court of the county where the person who died lived, or where the minor or adult who needs protection lives or is found.</p>
+      <p class="muted narrow">File in the probate court of the county where the person who died lived, or where the minor or adult who needs protection lives or is found. Each Georgia county has its own probate court, judge, and local procedures.</p>
     </div>
     <section style="padding-top:32px">
       <div class="tool">
         <div class="field" style="max-width:420px"><label for="county">County</label><select id="county"><option value="">Choose a county</option></select></div>
         <div id="county-card"></div>
       </div>
+      <h2 style="margin-top:48px">All 159 counties</h2>
+      <p class="muted narrow" id="county-progress"></p>
+      <ul class="county-grid" id="county-grid"></ul>
+      <p class="muted" style="font-size:.85rem;margin-top:24px">Court contacts come from the <a href="https://gaprobate.gov/probate-courts-directory/" target="_blank" rel="noopener">Probate Courts Directory</a> of the Council of Probate Court Judges of Georgia and each court's own website. County seat and population come from U.S. Census Bureau figures. Judges, staff, hours, and fees change, so call the court before you go or file. Georgia Probate Forms is not affiliated with any court.</p>
     </section>
   </div>
 </div>
@@ -445,29 +458,83 @@ footer a{color:var(--muted)}
   <div class="wrap">
     <div class="page-head">
       <h1>Find a probate attorney</h1>
-      <p class="muted narrow">Our directory of Georgia attorneys who handle probate, organized by county and matter type, is being built now. Online requests aren't open yet, and nothing entered below is sent.</p>
+      <p class="muted narrow">Our directory of Georgia attorneys who handle probate, organized by county and matter type, is being built now. When it opens, you browse listings and choose who to contact. We don't match you with an attorney.</p>
     </div>
     <section style="padding-top:32px">
       <div class="tool" style="max-width:720px">
         <div class="row">
-          <div class="field"><label for="a-name">Your name</label><input id="a-name" autocomplete="name"></div>
-          <div class="field"><label for="a-contact">Email or phone</label><input id="a-contact" autocomplete="email"></div>
-        </div>
-        <div class="row">
           <div class="field"><label for="a-county">County</label><select id="a-county"><option value="">Choose a county</option></select></div>
           <div class="field"><label for="a-matter">Matter</label><select id="a-matter"></select></div>
         </div>
-        <div class="field"><label for="a-contested">Does anyone disagree about what should happen?</label>
-          <select id="a-contested"><option>No, everyone agrees</option><option>Yes, there's a dispute</option><option>Not sure yet</option></select>
-        </div>
-        <div class="field"><label for="a-notes">Anything else we should know</label><textarea id="a-notes" rows="4"></textarea></div>
-        <button class="btn" id="a-submit" type="button">Send my request</button>
         <div id="a-result" aria-live="polite"></div>
-        <p class="muted" style="font-size:.85rem;margin-top:16px">Georgia Probate Forms is not a law firm and does not give legal advice. Sending a request does not create an attorney-client relationship. Don't include confidential details until you've spoken with an attorney.</p>
       </div>
-      <h2 style="margin-top:56px">Attorneys: join the directory</h2>
-      <p class="narrow">Listings are organized by county and matter type. Licensed Georgia attorneys who handle estates, Year's Support, guardianship, or conservatorship can request a listing.</p>
-      <a class="btn ghost" href="#attorney">Request a listing</a>
+      <h2 style="margin-top:48px">How the directory works</h2>
+      <ul class="narrow">
+        <li><b>The directory is advertising.</b> A listing is not a recommendation, endorsement, referral, or certification by Georgia Probate Forms. Georgia Probate Forms is not a lawyer referral service.</li>
+        <li><b>You choose.</b> We don't match you with an attorney, and we don't receive any fee when you hire one.</li>
+        <li><b>Flat fees only.</b> Attorneys may pay a flat monthly fee for a profile labeled "Sponsored." The fee is the same for every attorney in a county and never depends on inquiries, clients, or fees.</li>
+        <li><b>Status checks.</b> Before listing, we confirm each attorney's active status with the <a href="https://www.gabar.org/" target="_blank" rel="noopener">State Bar of Georgia</a>. You can check any Georgia attorney there yourself.</li>
+        <li><b>No attorney-client relationship</b> is created by viewing a listing or contacting an attorney.</li>
+      </ul>
+      <p class="narrow"><a href="#legal/directory">Read the full directory disclosure</a></p>
+      <h2 style="margin-top:48px">Attorneys: join the directory</h2>
+      <p class="narrow">Active members in good standing of the State Bar of Georgia who handle estates, Year's Support, guardianship, or conservatorship will be able to request a listing when the directory opens.</p>
+    </section>
+  </div>
+</div>
+
+<!-- LEGAL -->
+<div class="page" id="page-legal">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>About and legal</h1>
+      <p class="muted narrow">Georgia Probate Forms is an independent publishing business. It is not a law firm, does not give legal advice or represent anyone, and is not a lawyer referral service.</p>
+    </div>
+    <section style="padding-top:24px" class="narrow legal">
+      <h2 id="legal-disclaimer">Legal information disclaimer</h2>
+      <p><b>Georgia Probate Forms provides legal information, not legal advice.</b> The guides, tools, and county pages explain Georgia law and court procedures in general terms. They are not a substitute for advice from a lawyer about your situation. Laws, court rules, forms, and fees change, and how the law applies depends on the facts.</p>
+      <p><b>No attorney-client relationship.</b> Using this site, its tools, or its forms, or contacting an attorney listed here, does not create an attorney-client relationship with Georgia Probate Forms or anyone else. Don't send us confidential information about your situation.</p>
+      <p><b>Not affiliated with any court.</b> Georgia Probate Forms is not affiliated with, endorsed by, or speaking for any Georgia probate court, the Council of Probate Court Judges of Georgia, or the State Bar of Georgia. Official forms are published by the Council at <a href="https://gaprobate.gov/standard-forms/" target="_blank" rel="noopener">gaprobate.gov</a>.</p>
+      <p><b>Tools and estimates.</b> Calculators, checklists, timelines, and suggestions are informational. They do not determine your rights, deadlines, or costs.</p>
+      <p><b>No warranty.</b> Content is provided "as is" without warranties of any kind. To the extent the law allows, Georgia Probate Forms is not liable for any loss arising from use of or reliance on this site.</p>
+      <p><b>Get legal advice.</b> For advice about your situation, consult a Georgia-licensed attorney.</p>
+
+      <h2 id="legal-tool">Form tool terms</h2>
+      <h3>What the tool does</h3>
+      <p>The tool lets you complete the official standard forms published by the Council of Probate Court Judges of Georgia by answering questions. Based only on information you have entered, it may suggest a form or suggest answers. Each suggestion is automated, shows the information and published rule it is based on, and goes on your form only if you accept or edit it.</p>
+      <h3>What the tool does not do</h3>
+      <ul>
+        <li>Make the final choice of which form or legal path applies to you. Any suggestion is based only on your answers, and the choice is yours.</li>
+        <li>Guarantee that any suggestion is correct or complete for your situation, check your answers for legal correctness, or have a person review your form.</li>
+        <li>File anything with a court, or communicate with a court for you.</li>
+        <li>Give legal advice or represent you.</li>
+      </ul>
+      <p><b>Suggestions are not legal advice.</b> They are generated automatically from your entries and general published rules. They don't account for facts you haven't entered and may be wrong for your situation.</p>
+      <p><b>Your responsibilities.</b> You choose the form and supply every answer. You are responsible for the accuracy of your answers, for signing the form (many are signed under oath), for filing it with the correct court, for paying fees, and for meeting deadlines.</p>
+      <p><b>Current forms and court requirements.</b> Forms, rules, and fees change. Confirm requirements with the probate court before filing.</p>
+      <p><b>Cost.</b> The tool is free.</p>
+      <p><b>When to get legal help.</b> If you're unsure how to answer a question, or your situation involves a dispute, significant debts, real estate sales, minors, or an incapacitated adult, consider consulting a Georgia probate attorney.</p>
+
+      <h2 id="legal-directory">Directory disclosure</h2>
+      <p><b>The Georgia Probate Forms attorney directory is advertising.</b></p>
+      <ul>
+        <li><b>Not an endorsement or referral.</b> Listing an attorney is not a recommendation, endorsement, referral, or certification of the attorney's skill or quality.</li>
+        <li><b>How attorneys are listed.</b> Any active member in good standing of the State Bar of Georgia who handles probate, guardianship, or estate matters may request a free basic listing. Attorneys may pay a flat monthly fee for an enhanced profile in a county, labeled "Sponsored." The fee is the same for every attorney in that county and does not depend on the number of inquiries or clients an attorney receives.</li>
+        <li><b>How results are ordered.</b> Results are not ordered by payment. Sponsored profiles do not appear higher than basic listings.</li>
+        <li><b>What we verify.</b> Before listing and about every 6 months, we confirm each attorney's active status with the State Bar of Georgia and check for public discipline. Other profile content is provided by the attorney.</li>
+        <li><b>You choose.</b> We do not match you with an attorney, and we receive no fee when you hire one.</li>
+      </ul>
+
+      <h2 id="legal-privacy">Privacy</h2>
+      <p>Probate involves sensitive information about families, money, and health, so this site is built to collect as little as possible.</p>
+      <ul>
+        <li><b>Form tool and calculators.</b> Your answers are stored only in your own browser on this device (local storage). They are not sent to us or to anyone else. Use "Clear my answers" in the tool to delete them, or clear your browser's site data.</li>
+        <li><b>No accounts, no sign-ups.</b> The site has no accounts, email lists, or contact forms at this time.</li>
+        <li><b>Hosting.</b> The site is hosted on GitHub Pages. Like any web host, GitHub may log technical data such as IP addresses to operate and secure the service.</li>
+        <li><b>What we never do.</b> We never sell personal information, and we never share what you enter in the form tool with attorneys or advertisers.</li>
+        <li><b>Information about others.</b> Probate forms ask about other people, such as heirs, minors, and wards. Enter only what the form requires, and don't enter Social Security numbers or full account numbers unless an official form requires them.</li>
+      </ul>
+      <p>If we add features that collect information, such as attorney contact requests, we'll update this page first.</p>
     </section>
   </div>
 </div>
@@ -478,7 +545,7 @@ footer a{color:var(--muted)}
   <div class="wrap cols">
     <div>
       <p><b style="color:var(--ink)">Georgia Probate Forms</b></p>
-      <p>Legal information, not legal advice. Georgia Probate Forms is not a law firm. Using this site does not create an attorney-client relationship. Statutory references are to the Official Code of Georgia Annotated; confirm current law and local rules with the probate court or a Georgia attorney.</p>
+      <p>Legal information, not legal advice. Georgia Probate Forms is an independent publishing business, not a law firm, and is not affiliated with any court. Using this site does not create an attorney-client relationship. Statutory references are to the Official Code of Georgia Annotated; confirm current law and local rules with the probate court or a Georgia attorney.</p>
     </div>
     <div><ul>
       <li><a href="#guides" data-route="guides">Guides</a></li>
@@ -491,11 +558,13 @@ footer a{color:var(--muted)}
       <li><a href="#faq" data-route="faq">FAQ</a></li>
       <li><a href="#news" data-route="news">News</a></li>
       <li><a href="#attorney" data-route="attorney">Find an attorney</a></li>
+      <li><a href="#legal" data-route="legal">About and legal</a></li>
       <li><a href="https://www.gaprobate.gov" target="_blank" rel="noopener">Official standard forms</a></li>
     </ul></div>
   </div>
 </footer>
 
+<script src="data/counties.js"></script>
 <script>
 const MATTERS = {
   estate:{
@@ -665,12 +734,41 @@ function showFormCard(id){const f=STANDARD_FORMS.find(x=>x.id===id);if(!f)return
   const el=document.getElementById(id);document.querySelectorAll(".form-card.hl").forEach(x=>x.classList.remove("hl"));el.classList.add("hl");
   setTimeout(()=>el.scrollIntoView({block:"center"}),0);return true;}
 
-/* counties */
-[$("#county"),$("#a-county")].forEach(sel=>COUNTIES.forEach(c=>sel.add(new Option(c+" County",c))));
-$("#county").addEventListener("change",e=>{const c=e.target.value;if(!c){$("#county-card").innerHTML="";return;}
-  $("#county-card").innerHTML=`<div class="county-card"><h2>${esc(c)} County Probate Court</h2>
-  <dl class="dl"><dt>Address</dt><dd>Listing coming soon</dd><dt>Phone</dt><dd>Listing coming soon</dd><dt>Filing</dt><dd>Check whether the court accepts e-filing or in-person filing only</dd><dt>Fees</dt><dd>Set by statute; confirm the current schedule with the clerk</dd><dt>Legal organ</dt><dd>The newspaper where estate notices are published</dd></dl>
-  <p style="margin-top:20px"><a class="btn ghost" href="#attorney">Find an attorney in ${esc(c)} County</a></p></div>`;});
+/* counties: data/counties.js (generated from data/counties.json) */
+const CD=(window.COUNTY_DATA||[]);const CBY={};CD.forEach(r=>{CBY[r.slug]=r;CBY[r.county]=r;});
+const cslug=c=>(CBY[c]&&CBY[c].slug)||c.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return u}};
+const pending=`<span class="muted">Not yet verified. Call the court to confirm.</span>`;
+const dd=v=>v?esc(v):pending;
+COUNTIES.forEach(c=>{$("#county").add(new Option(c+" County",cslug(c)));$("#a-county").add(new Option(c+" County",c));});
+function countyHTML(r){
+  const tel=r.phone?`<a href="tel:${r.phone.replace(/[^0-9]/g,"")}">${esc(r.phone)}</a>`:pending;
+  const web=r.website?`<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(hostOf(r.website))}</a>`:`<span class="muted">No court website listed</span>`;
+  const srcs=[[r.court_info_source,"Council of Probate Court Judges directory"],[r.efile_source,"E-filing"],[r.legal_organ_source,"Legal organ"],[r.population_source,"Population and county seat"]].filter(x=>x[0]);
+  return `<div class="county-card" id="c-${r.slug}"><h2>${esc(r.county)} County Probate Court</h2>
+  <p>${r.judge?`<span class="badge">Court contacts checked ${esc(r.last_verified||"")}</span>`:`<span class="badge warn">Research in progress</span>`}</p>
+  <dl class="dl">
+   <dt>Probate judge</dt><dd>${dd(r.judge)}</dd>
+   <dt>Chief clerk</dt><dd>${dd(r.chief_clerk)}</dd>
+   <dt>Phone</dt><dd>${tel}</dd>
+   <dt>Court website</dt><dd>${web}</dd>
+   ${r.address?`<dt>Address</dt><dd>${esc(r.address)}</dd>`:""}
+   ${r.hours?`<dt>Hours</dt><dd>${esc(r.hours)}</dd>`:""}
+   <dt>County seat</dt><dd>${esc(r.county_seat||"")}</dd>
+   <dt>Population</dt><dd>${r.population?r.population.toLocaleString("en-US"):""}</dd>
+   <dt>E-filing</dt><dd>${r.efile?esc(r.efile):`<span class="muted">Not yet verified. Ask the clerk whether the court accepts electronic filing.</span>`}</dd>
+   <dt>Legal organ</dt><dd>${r.legal_organ?esc(r.legal_organ):`<span class="muted">Not yet verified. This is the newspaper where estate notices, such as notice to creditors, are published.</span>`}</dd>
+   <dt>Filing fees</dt><dd>Probate court filing fees are set statewide by O.C.G.A. § 15-9-60. Some counties add local fees, such as technology fees. Confirm the current amount with the clerk.</dd>
+  </dl>
+  ${r.notes?`<p class="muted" style="margin-top:12px">${esc(r.notes)}</p>`:""}
+  <p class="src">Sources: ${srcs.map(x=>`<a href="${esc(x[0])}" target="_blank" rel="noopener">${esc(x[1])}</a>`).join(" · ")}</p>
+  <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="#prepare">Prepare a form</a><a class="btn ghost" href="#attorney/${encodeURIComponent(r.county)}">Find an attorney in ${esc(r.county)} County</a></p></div>`;}
+function showCounty(sl){const r=CBY[sl];const sel=$("#county");
+  if(!r){sel.value="";$("#county-card").innerHTML="";return;}
+  sel.value=r.slug;$("#county-card").innerHTML=countyHTML(r);}
+$("#county").addEventListener("change",e=>{location.hash=e.target.value?"#counties/"+e.target.value:"#counties";});
+$("#county-grid").innerHTML=COUNTIES.map(c=>{const r=CBY[c]||{};return `<li><a href="#counties/${cslug(c)}">${esc(c)}</a>${r.judge?"":` <span class="pend">(in progress)</span>`}</li>`}).join("");
+$("#county-progress").textContent=`Court contacts checked for ${CD.filter(r=>r.judge).length} of 159 counties. The rest are being added.`;
 
 /* deadline tools */
 const fmt=d=>d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
@@ -699,10 +797,12 @@ const general=[["Which county do I file in?","For an estate, the county where th
 $("#faq-body").innerHTML=`<h2>General</h2><div class="faq-group">${general.map(q=>`<details><summary>${esc(q[0])}</summary><div>${esc(q[1])}</div></details>`).join("")}</div>`+
   ORDER.map(k=>`<h2>${esc(MATTERS[k].title)}</h2><div class="faq-group">${MATTERS[k].faq.map(q=>`<details><summary>${esc(q[0])}</summary><div>${esc(q[1])}</div></details>`).join("")}</div>`).join("");
 
-/* attorney request: not connected to a form service yet, so nothing is sent */
-$("#a-submit").addEventListener("click",()=>{
-  $("#a-result").innerHTML=`<div class="notice"><b>Online requests aren't open yet.</b> Nothing you entered was sent or saved. Check back soon, or use the guides and county pages in the meantime.</div>`;});
-
+/* attorney directory: not open yet; browsing only, nothing is collected */
+function attorneyNote(){const c=$("#a-county").value,m=$("#a-matter").value;
+  if(!c){$("#a-result").innerHTML="";return;}
+  const mt=MATTERS[m]?MATTERS[m].title.toLowerCase():"probate matters";
+  $("#a-result").innerHTML=`<div class="notice"><b>No listings yet for ${esc(c)} County.</b> The directory isn't open yet. In the meantime, see the <a href="#counties/${cslug(c)}">${esc(c)} County Probate Court page</a>, or check a Georgia attorney's status with the <a href="https://www.gabar.org/" target="_blank" rel="noopener">State Bar of Georgia</a>.</div>`;}
+["#a-county","#a-matter"].forEach(x=>$(x).addEventListener("change",attorneyNote));
 
 /* ===== form tool: answers stay in this browser (localStorage); suggestions use only the user's own entries ===== */
 const PREP_KEY="gpf-tool-v1";
@@ -926,7 +1026,9 @@ function route(){const h=(location.hash||"#home").slice(1).split("/");let p=h[0]
   document.querySelectorAll("nav.main a").forEach(a=>{if(a.dataset.route===p)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   if(p==="guides")renderGuide(h[1]||currentGuide);
   if(p==="forms"){if(h[1]&&MATTERS[h[1]])fm.value=h[1];renderForms();if(h[1]&&STANDARD_FORMS.some(f=>f.id===h[1]))cardId=h[1];}
-  if(p==="attorney"&&h[1]&&MATTERS[h[1]])am.value=h[1];
+  if(p==="attorney"&&h[1]){const v=decodeURIComponent(h[1]);if(MATTERS[v])am.value=v;else if(COUNTIES.includes(v))$("#a-county").value=v;attorneyNote();}
+  if(p==="counties")showCounty(h[1]||"");
+  if(p==="legal"&&h[1]){const el=document.getElementById("legal-"+h[1]);if(el)setTimeout(()=>el.scrollIntoView(),0);}
   if(p==="prepare"){if(h[1]&&FS[h[1]]){S.form=h[1];prepSave();}prepShow();}
   $("#mainnav").classList.remove("open");$(".menu-btn").setAttribute("aria-expanded","false");
   window.scrollTo(0,0);if(cardId)showFormCard(cardId);}
