@@ -8,31 +8,28 @@
 <link rel="canonical" href="https://georgiaprobateforms.com/">
 <meta property="og:url" content="https://georgiaprobateforms.com/">
 <meta property="og:site_name" content="Georgia Probate Forms">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Georgia Probate Forms">
+<meta property="og:description" content="Plain-language help with Georgia probate court forms: estates, Year's Support, guardianship and conservatorship.">
+<meta property="og:image" content="https://georgiaprobateforms.com/brand/png/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Georgia Probate Forms logo with the line: plain-language help with Georgia probate forms">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F4D3F" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101614" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/tokens.css">
 <style>
 :root{
-  --paper:#F7F8FA; --surface:#FFFFFF; --ink:#14213D; --muted:#4B5A70;
-  --pine:#14213D; --pine-soft:#E0E8F0; --pine-ink:#FFFFFF; --link:#3D5A80;
-  --marigold:#8F6516; --marigold-soft:#F6E7C8; --brass:#C08A2E; --rule:#D5DCE6;
-  --serif:"Newsreader", Georgia, "Times New Roman", serif;
-  --sans:"Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* Colors, fonts and spacing come from assets/css/tokens.css (see brand/GUIDELINES.md). */
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --paper:#0F1626; --surface:#162036; --ink:#E6ECF4; --muted:#A5B3C7;
-    --pine:#8FB0D9; --pine-soft:#1E2D4A; --pine-ink:#0F1626; --link:#9DBDE6;
-    --marigold:#E0B25A; --marigold-soft:#3A2E14; --brass:#C08A2E; --rule:#2A3A55;
-  }
-}
-:root[data-theme="dark"]{
-  --paper:#0F1626; --surface:#162036; --ink:#E6ECF4; --muted:#A5B3C7;
-  --pine:#8FB0D9; --pine-soft:#1E2D4A; --pine-ink:#0F1626; --link:#9DBDE6;
-  --marigold:#E0B25A; --marigold-soft:#3A2E14; --brass:#C08A2E; --rule:#2A3A55;
 }
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
@@ -58,8 +55,9 @@ a.btn{color:var(--pine-ink)}a.btn.ghost{color:var(--pine)}
 header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.seal{width:34px;height:34px;flex:none}
-.brand b{font-family:var(--serif);font-weight:600;font-size:1.3rem;letter-spacing:-.01em}
+.logo-mark{width:36px;height:36px;flex:none;border-radius:8px}
+.brand b span{color:var(--color-accent)}
+.brand b{font-family:var(--serif);font-weight:600;font-variation-settings:"opsz" 72;font-size:1.3rem;letter-spacing:-.01em}
 nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
 nav.main a{display:block;padding:8px 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:.93rem;font-weight:500}
 nav.main a[aria-current="page"]{background:var(--pine-soft);color:var(--ink)}
@@ -152,6 +150,7 @@ details > div{padding:0 0 18px;color:var(--muted)}
 .field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
 .field label{font-weight:600;font-size:.92rem}
 .field .hint{font-size:.85rem;color:var(--muted)}
+input[type=checkbox],input[type=radio]{accent-color:var(--color-primary)}
 input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1.5px solid var(--rule);border-radius:6px;padding:10px 12px;width:100%}
 input:focus,select:focus,textarea:focus{border-color:var(--pine);outline:none;box-shadow:0 0 0 3px var(--pine-soft)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -159,7 +158,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pine);outline:none;bo
 .deadlines{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid var(--rule)}
 .deadlines li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
 .deadlines time{font-weight:700;color:var(--marigold)}
-.deadlines li.past time{color:#B3261E}
+.deadlines li.past time{color:var(--color-danger)}
 @media (max-width:560px){.deadlines li{grid-template-columns:1fr;gap:2px}}
 .table-scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
@@ -189,7 +188,7 @@ th{font-weight:600;background:var(--pine-soft)}
 .county-grid a:hover{text-decoration:underline}
 .county-grid .pend{color:var(--muted);font-size:.8rem}
 .badge{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:2px 8px;border-radius:99px;background:var(--pine-soft);color:var(--ink)}
-.badge.warn{background:#f6e7c8}
+.badge.warn{background:var(--color-accent-soft);color:var(--color-accent)}
 .county-card .src{font-size:.85rem;color:var(--muted);margin-top:16px}
 .legal h2{margin-top:40px}
 .legal h3{margin-top:24px;font-size:1.05rem}
@@ -203,6 +202,15 @@ th{font-weight:600;background:var(--pine-soft)}
 
 .notice{background:var(--marigold-soft);border-left:4px solid var(--marigold);padding:14px 18px;border-radius:0 6px 6px 0;font-size:.95rem;margin:20px 0}
 .ok{background:var(--pine-soft);border-left:4px solid var(--pine);padding:14px 18px;border-radius:0 6px 6px 0;margin-top:16px}
+
+/* brand: icons, external links, footer logo */
+.ico{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:-5px}
+.strip .ico{width:30px;height:30px;color:inherit;margin-bottom:10px;display:block}
+.strip{border-top-color:var(--color-accent-graphic)}
+a[target="_blank"]:not(.btn)::after{content:"";display:inline-block;width:.8em;height:.8em;margin-left:.25em;vertical-align:-.05em;background:currentColor;-webkit-mask:url(brand/icons/external.svg) center/contain no-repeat;mask:url(brand/icons/external.svg) center/contain no-repeat;opacity:.75}
+.foot-brand{display:inline-block}
+.foot-brand img{display:block;height:32px;width:auto}
+.btn{border-radius:var(--radius-sm)}
 
 footer{border-top:1px solid var(--rule);padding:40px 0 48px;font-size:.88rem;color:var(--muted)}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
@@ -230,8 +238,7 @@ footer a{color:var(--muted)}
 .sugg .why{color:var(--muted);font-size:.88rem}
 .sugg.accepted{opacity:.85}
 .warn{background:var(--marigold-soft);border-left:4px solid var(--marigold);padding:12px 16px;border-radius:0 6px 6px 0;margin:10px 0;font-size:.93rem}
-.tier3{background:#FBE3E1;color:#5C1410;border-left:4px solid #B3261E;padding:12px 16px;border-radius:0 6px 6px 0;margin:12px 0;font-size:.93rem}
-@media (prefers-color-scheme:dark){.tier3{background:#3A1614;color:#F6D3CF}}
+.tier3{background:var(--color-danger-soft);color:var(--color-danger-text);border-left:4px solid var(--color-danger);padding:12px 16px;border-radius:0 6px 6px 0;margin:12px 0;font-size:.93rem}
 .prep-pick{display:flex;flex-direction:column;gap:8px;margin:10px 0 16px}
 .prep-pick a{font-weight:600}
 .gate label{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:.95rem}
@@ -251,8 +258,8 @@ footer a{color:var(--muted)}
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="#home" data-route="home">
-      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 29h18M13 27V17m4.7 10V17m4.6 10V17M27 27V17M10 16l10-6 10 6z" fill="none" stroke="var(--brass)" stroke-width="1.8" stroke-linejoin="round"/></svg>
-      <b>Georgia Probate Forms</b>
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="var(--gpf-pine-700)"/><path d="M21 11h16.5l8.5 8.5V51a2.5 2.5 0 0 1-2.5 2.5H21a2.5 2.5 0 0 1-2.5-2.5V13.5A2.5 2.5 0 0 1 21 11z" fill="#fff"/><path d="M37.5 11v6a2.5 2.5 0 0 0 2.5 2.5h6z" fill="var(--gpf-pine-100)"/><path d="M24.5 25h15m-15 6.5H35" stroke="var(--gpf-pine-700)" stroke-width="3" stroke-linecap="round"/><path d="M24.5 42l4.2 4.2 9.3-9.3" stroke="var(--gpf-clay-500)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      <b>Georgia Probate <span>Forms</span></b>
     </a>
     <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
     <nav class="main" id="mainnav" aria-label="Main">
@@ -292,9 +299,9 @@ footer a{color:var(--muted)}
 
   <div class="strip">
     <div class="wrap">
-      <div><h3>Know your deadlines</h3><p>Year's Support has a 24-month window. Inventories, creditor notices, and annual returns each run on their own clock. <a href="#tools" data-route="tools">Calculate yours</a>.</p></div>
-      <div><h3>Find your county's court</h3><p>All 159 Georgia counties have their own probate judge, filing fees, and local habits. <a href="#counties" data-route="counties">Look up your court</a>.</p></div>
-      <div><h3>Represent yourself, or don't</h3><p>Many uncontested matters are filed without a lawyer. When there's a fight, an asset question, or a will contest, <a href="#attorney" data-route="attorney">talk to a probate attorney</a>.</p></div>
+      <div><svg class="ico" aria-hidden="true"><use href="brand/icons/sprite.svg#i-calendar"/></svg><h3>Know your deadlines</h3><p>Year's Support has a 24-month window. Inventories, creditor notices, and annual returns each run on their own clock. <a href="#tools" data-route="tools">Calculate yours</a>.</p></div>
+      <div><svg class="ico" aria-hidden="true"><use href="brand/icons/sprite.svg#i-county"/></svg><h3>Find your county's court</h3><p>All 159 Georgia counties have their own probate judge, filing fees, and local habits. <a href="#counties" data-route="counties">Look up your court</a>.</p></div>
+      <div><svg class="ico" aria-hidden="true"><use href="brand/icons/sprite.svg#i-attorney"/></svg><h3>Represent yourself, or don't</h3><p>Many uncontested matters are filed without a lawyer. When there's a fight, an asset question, or a will contest, <a href="#attorney" data-route="attorney">talk to a probate attorney</a>.</p></div>
     </div>
   </div>
 
@@ -547,7 +554,7 @@ footer a{color:var(--muted)}
 <footer>
   <div class="wrap cols">
     <div>
-      <p><b style="color:var(--ink)">Georgia Probate Forms</b></p>
+      <p><a class="foot-brand" href="#home" data-route="home"><picture><source srcset="brand/logo/gpf-logo-horizontal-reverse.svg" media="(prefers-color-scheme: dark)"><img src="brand/logo/gpf-logo-horizontal-color.svg" alt="Georgia Probate Forms" width="199" height="32"></picture></a></p>
       <p>Legal information, not legal advice. Georgia Probate Forms is an independent publishing business. It is not a government site and is not affiliated with any Georgia probate court or the Council of Probate Court Judges. Georgia Probate Forms is not a law firm. Using this site does not create an attorney-client relationship. Statutory references are to the Official Code of Georgia Annotated; confirm current law and local rules with the probate court or a Georgia attorney.</p>
     </div>
     <div><ul>
