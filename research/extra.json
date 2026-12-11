@@ -1,0 +1,638 @@
+{
+ "Appling": {
+  "legal_organ": "The Baxley News-Banner (Baxley) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Atkinson": {
+  "legal_organ": "The Atkinson County Citizen (Pearson) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Bacon": {
+  "legal_organ": "The Alma Times (Alma) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Baker": {
+  "legal_organ": "Mitchell County Enterprise-Journal (Camilla) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Baldwin": {
+  "legal_organ": "The Baldwin Bulletin (Milledgeville); The Union-Recorder (Milledgeville) (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Banks": {
+  "legal_organ": "The Banks County News (Homer) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Barrow": {
+  "legal_organ": "Barrow News-Journal (Winder) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Bartow": {
+  "legal_organ": "The Daily Tribune News (Cartersville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Ben Hill": {
+  "legal_organ": "The Herald-Leader (Fitzgerald) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Berrien": {
+  "legal_organ": "The Berrien Press (Nashville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Bibb": {
+  "legal_organ": "The Macon Melody; The Macon Telegraph; Monroe County/Macon Reporter (Forsyth) (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Bleckley": {
+  "legal_organ": "The Cochran Journal (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Brantley": {
+  "legal_organ": "The Brantley Beacon (Nahunta) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Brooks": {
+  "legal_organ": "Quitman Free Press (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Bryan": {
+  "legal_organ": "Bryan County News (Richmond Hill) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Bulloch": {
+  "legal_organ": "Statesboro Herald (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Burke": {
+  "legal_organ": "The True Citizen (Waynesboro) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Butts": {
+  "legal_organ": "Jackson Progress-Argus (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Calhoun": {
+  "legal_organ": "The Albany Herald (Albany) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Camden": {
+  "legal_organ": "Tribune & Georgian (St. Marys) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Candler": {
+  "legal_organ": "The Metter Advertiser (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Carroll": {
+  "legal_organ": "Times-Georgian (Carrollton) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Catoosa": {
+  "legal_organ": "The Catoosa County News (Ringgold) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Charlton": {
+  "legal_organ": "Charlton County Herald (Folkston) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Chatham": {
+  "legal_organ": "Savannah Morning News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Chattahoochee": {
+  "legal_organ": "The Journal (Buena Vista) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Chattooga": {
+  "legal_organ": "The Summerville News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Cherokee": {
+  "legal_organ": "The Cherokee Tribune (Canton) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Clarke": {
+  "legal_organ": "Athens Banner-Herald (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Clay": {
+  "legal_organ": "Cuthbert Southern Tribune (Cuthbert) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Clayton": {
+  "legal_organ": "Clayton News (Jonesboro) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Clinch": {
+  "legal_organ": "The Clinch County News (Homerville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Cobb": {
+  "legal_organ": "Marietta Daily Journal (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Coffee": {
+  "legal_organ": "The Douglas Enterprise (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Colquitt": {
+  "legal_organ": "The Moultrie Observer (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Columbia": {
+  "legal_organ": "The Augusta Chronicle (Augusta) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Cook": {
+  "legal_organ": "Adel News-Tribune (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Coweta": {
+  "legal_organ": "The Newnan Times-Herald (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Crawford": {
+  "legal_organ": "The Georgia Post (Roberta) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Crisp": {
+  "legal_organ": "The Cordele Dispatch (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Dade": {
+  "legal_organ": "Dade County Sentinel (Trenton) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Dawson": {
+  "legal_organ": "Dawson County News (Dawsonville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Decatur": {
+  "legal_organ": "The Post-Searchlight (Bainbridge) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "DeKalb": {
+  "legal_organ": "The Champion (Decatur) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Dodge": {
+  "legal_organ": "The Dodge County News (Eastman) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Dooly": {
+  "legal_organ": "The News Observer (Vienna) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Dougherty": {
+  "legal_organ": "The Albany Herald (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Douglas": {
+  "legal_organ": "Douglas County Sentinel (Douglasville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Early": {
+  "legal_organ": "Early County News (Blakely) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Echols": {
+  "legal_organ": "The Valdosta Daily Times (Valdosta) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Effingham": {
+  "legal_organ": "Effingham Herald (Rincon) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Elbert": {
+  "legal_organ": "The Elberton Star (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Emanuel": {
+  "legal_organ": "The Forest-Blade (Swainsboro) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Evans": {
+  "legal_organ": "The Claxton Enterprise (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Fannin": {
+  "legal_organ": "The News Observer (Blue Ridge) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Fayette": {
+  "legal_organ": "Fayette County News (Fayetteville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Floyd": {
+  "legal_organ": "Rome News-Tribune (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Forsyth": {
+  "legal_organ": "Forsyth County News (Cumming) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Franklin": {
+  "legal_organ": "Franklin County Citizen Leader (Lavonia) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Fulton": {
+  "legal_organ": "South Fulton Neighbor (Atlanta) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Gilmer": {
+  "legal_organ": "Times-Courier (Ellijay) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Glascock": {
+  "legal_organ": "Jefferson Reporter/News and Farmer (Louisville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Glynn": {
+  "legal_organ": "The Brunswick News; The Islander (St. Simons) (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Gordon": {
+  "legal_organ": "Calhoun Times (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Grady": {
+  "legal_organ": "The Cairo Messenger (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Greene": {
+  "legal_organ": "The Herald Journal (Greensboro); Lake Oconee News (Greensboro) (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Gwinnett": {
+  "legal_organ": "Gwinnett Daily Post (Lawrenceville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Habersham": {
+  "legal_organ": "The Northeast Georgian (Cornelia) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Hall": {
+  "legal_organ": "The Times (Gainesville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Hancock": {
+  "legal_organ": "The Sparta Ishmaelite (Sparta) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Haralson": {
+  "legal_organ": "Haralson County Gateway-Beacon (Bremen) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Harris": {
+  "legal_organ": "The Harris County Journal (Hamilton) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Hart": {
+  "legal_organ": "The Hartwell Sun (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Heard": {
+  "legal_organ": "The News and Banner (Franklin) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Henry": {
+  "legal_organ": "Henry Herald (McDonough) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Houston": {
+  "legal_organ": "Houston Home Journal (Perry) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Irwin": {
+  "legal_organ": "The Ocilla Star (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Jackson": {
+  "legal_organ": "The Jackson Herald (Jefferson); Braselton News (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Jasper": {
+  "legal_organ": "The Monticello News (Monticello) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Jeff Davis": {
+  "legal_organ": "Jeff Davis Ledger (Hazlehurst) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Jefferson": {
+  "legal_organ": "Jefferson Reporter/News and Farmer (Louisville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Jenkins": {
+  "legal_organ": "The Millen News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Johnson": {
+  "legal_organ": "The Johnson Journal (Wrightsville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Jones": {
+  "legal_organ": "The Jones County News (Gray) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Lamar": {
+  "legal_organ": "The Herald-Gazette (Barnesville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Lanier": {
+  "legal_organ": "The Lanier County Advocate (Lakeland) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Laurens": {
+  "legal_organ": "The Courier Herald (Dublin) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Lee": {
+  "legal_organ": "The Lee County Ledger (Leesburg) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Liberty": {
+  "legal_organ": "The Coastal Courier (Hinesville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Lincoln": {
+  "legal_organ": "The Journal Messenger (Lincolnton) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Long": {
+  "legal_organ": "The Journal Sentinel (Reidsville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Lowndes": {
+  "legal_organ": "The Valdosta Daily Times (Valdosta) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Lumpkin": {
+  "legal_organ": "The Dahlonega Nugget (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Macon": {
+  "legal_organ": "The Citizen Georgian (Montezuma) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Madison": {
+  "legal_organ": "The Madison County Journal (Danielsville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Marion": {
+  "legal_organ": "The Journal (Buena Vista) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "McDuffie": {
+  "legal_organ": "The McDuffie Progress (Thomson) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "McIntosh": {
+  "legal_organ": "The Darien News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Meriwether": {
+  "legal_organ": "Manchester Star-Mercury Vindicator (Greenville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Miller": {
+  "legal_organ": "Miller County Liberal (Colquitt) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Mitchell": {
+  "legal_organ": "Mitchell County Enterprise-Journal (Camilla) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Monroe": {
+  "legal_organ": "Monroe County Reporter (Forsyth) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Montgomery": {
+  "legal_organ": "The Advance (Vidalia); The Montgomery Monitor (Mount Vernon) (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Morgan": {
+  "legal_organ": "Morgan County Citizen (Madison) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Murray": {
+  "legal_organ": "The Chatsworth Times (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Muscogee": {
+  "legal_organ": "Columbus Ledger-Enquirer (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Newton": {
+  "legal_organ": "The Covington News; Newton Citizen (Covington) (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Oconee": {
+  "legal_organ": "The Oconee Enterprise (Watkinsville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Oglethorpe": {
+  "legal_organ": "The Oglethorpe Echo (Lexington) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Paulding": {
+  "legal_organ": "The Dallas New Era (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Peach": {
+  "legal_organ": "The Leader Tribune (Fort Valley) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Pickens": {
+  "legal_organ": "Pickens County Progress (Jasper) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Pierce": {
+  "legal_organ": "The Blackshear Times (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Pike": {
+  "legal_organ": "Pike County Journal & Reporter (Zebulon) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Polk": {
+  "legal_organ": "The Polk County Standard Journal (Cedartown) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Pulaski": {
+  "legal_organ": "Hawkinsville Dispatch & News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Putnam": {
+  "legal_organ": "The Eatonton Messenger (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Quitman": {
+  "legal_organ": "Cuthbert Southern Tribune (Cuthbert) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Rabun": {
+  "legal_organ": "The Clayton Tribune (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Randolph": {
+  "legal_organ": "Cuthbert Southern Tribune (Cuthbert) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Richmond": {
+  "legal_organ": "The Augusta Chronicle (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Rockdale": {
+  "legal_organ": "Rockdale Citizen (Conyers) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Schley": {
+  "legal_organ": "The Stewart Webster Journal Patriot-Citizen (Richland) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Screven": {
+  "legal_organ": "The Sylvania Times (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Seminole": {
+  "legal_organ": "Donalsonville News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Spalding": {
+  "legal_organ": "The Griffin Daily News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Stephens": {
+  "legal_organ": "The Toccoa Record (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Stewart": {
+  "legal_organ": "The Stewart Webster Journal Patriot-Citizen (Richland) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Sumter": {
+  "legal_organ": "Americus Times-Recorder (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Talbot": {
+  "legal_organ": "The Talbotton New Era (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Taliaferro": {
+  "legal_organ": "The Advocate-Democrat (Crawfordville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Tattnall": {
+  "legal_organ": "The Journal Sentinel (Reidsville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Taylor": {
+  "legal_organ": "Taylor County News (Butler) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Telfair": {
+  "legal_organ": "The Telfair Enterprise (McRae-Helena) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Terrell": {
+  "legal_organ": "The Dawson News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Thomas": {
+  "legal_organ": "Thomasville Times-Enterprise (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Tift": {
+  "legal_organ": "The Tifton Gazette (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Toombs": {
+  "legal_organ": "The Advance (Vidalia) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Towns": {
+  "legal_organ": "Towns County Herald (Hiawassee) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Treutlen": {
+  "legal_organ": "The Soperton News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Troup": {
+  "legal_organ": "LaGrange Daily News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Turner": {
+  "legal_organ": "The Wiregrass Farmer (Ashburn) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Twiggs": {
+  "legal_organ": "The Twiggs Times New Era (Jeffersonville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Union": {
+  "legal_organ": "The North Georgia News (Blairsville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Upson": {
+  "legal_organ": "Upson Beacon (Thomaston) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Walker": {
+  "legal_organ": "Walker County Messenger (LaFayette) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Walton": {
+  "legal_organ": "The Walton Tribune (Monroe) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Ware": {
+  "legal_organ": "Waycross Journal-Herald (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Warren": {
+  "legal_organ": "The Warren County Leader (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Washington": {
+  "legal_organ": "The Sandersville Georgian (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Wayne": {
+  "legal_organ": "The Press-Sentinel (Jesup) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Webster": {
+  "legal_organ": "Stewart Webster Journal Patriot-Citizen (Richland) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Wheeler": {
+  "legal_organ": "The Advance (Vidalia); Wheeler County Eagle (Alamo) (per the Georgia Press Association's 2026 legal organ list, which shows more than one; ask the court which to use)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "White": {
+  "legal_organ": "White County News (Cleveland) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Whitfield": {
+  "legal_organ": "Dalton Daily Citizen (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Wilcox": {
+  "legal_organ": "The Cordele Dispatch (Cordele) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Wilkes": {
+  "legal_organ": "The Journal Messenger (Lincolnton) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Wilkinson": {
+  "legal_organ": "The Wilkinson County Post (Irwinton) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ },
+ "Worth": {
+  "legal_organ": "The Sylvester Local News (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+ }
+}
