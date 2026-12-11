@@ -5,6 +5,7 @@ Plain-language help with Georgia probate court: estates, Year's Support, guardia
 Static site served by GitHub Pages from the `main` branch root.
 
 - `index.html` is the whole site (single page, hash routing).
+- Standard form cards on the Forms page come from the `STANDARD_FORMS` list in `index.html`, copied from https://gaprobate.gov/standard-forms/. Re-check that page when the Council revises forms and update titles and PDF links. Each card has a deep link: `#forms/gpcsf-13`, `#forms/supplement-4`.
 - `404.html` sends stray links back to the home page.
 - `CNAME` (added when a custom domain is set) holds the domain name.
 
