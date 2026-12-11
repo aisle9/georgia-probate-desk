@@ -203,6 +203,35 @@ footer a{color:var(--muted)}
   .roadmap-inner{animation:settle .35s ease-out}
   @keyframes settle{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 }
+
+/* form tool */
+.prep-mod input,.prep-mod select,.prep-mod textarea,#prep-app input,#prep-app select,#prep-app textarea{box-sizing:border-box;max-width:100%}
+.prep-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:900px){.prep-grid{grid-template-columns:1fr}}
+.prep-mod{border-top:1px solid var(--rule);padding-top:4px}
+.prep-mod > summary{font-family:var(--serif);font-size:1.15rem}
+.prep-list-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr)) auto;gap:8px;align-items:end;margin-bottom:8px}
+.prep-list-row button,.linkbtn{font:600 .85rem var(--sans);background:none;border:none;color:var(--link);cursor:pointer;padding:6px 4px;text-decoration:underline}
+.sugg{background:var(--pine-soft);border-left:4px solid var(--pine);padding:14px 18px;border-radius:0 6px 6px 0;margin:14px 0;font-size:.95rem}
+.sugg .tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--pine);margin-bottom:4px}
+.sugg ul{margin:6px 0 8px 18px;padding:0}
+.sugg .why{color:var(--muted);font-size:.88rem}
+.sugg.accepted{opacity:.85}
+.warn{background:var(--marigold-soft);border-left:4px solid var(--marigold);padding:12px 16px;border-radius:0 6px 6px 0;margin:10px 0;font-size:.93rem}
+.tier3{background:#FBE3E1;color:#5C1410;border-left:4px solid #B3261E;padding:12px 16px;border-radius:0 6px 6px 0;margin:12px 0;font-size:.93rem}
+@media (prefers-color-scheme:dark){.tier3{background:#3A1614;color:#F6D3CF}}
+.prep-pick{display:flex;flex-direction:column;gap:8px;margin:10px 0 16px}
+.prep-pick a{font-weight:600}
+.gate label{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:.95rem}
+.gate input{width:auto;margin-top:4px}
+.sheet h3{margin:18px 0 6px;font-size:1.05rem}
+.sheet table{min-width:0}
+@media print{
+  header.site,footer,nav,.no-print,.page:not(#page-prepare){display:none!important}
+  #page-prepare .prep-grid{display:block}
+  #prep-sheet{display:block!important}
+  body{background:#fff;color:#000}
+}
 </style>
 </head>
 <body>
@@ -219,6 +248,7 @@ footer a{color:var(--muted)}
         <li><a href="#guides" data-route="guides">Guides</a></li>
         <li><a href="#tools" data-route="tools">Deadline tools</a></li>
         <li><a href="#forms" data-route="forms">Forms</a></li>
+        <li><a href="#prepare" data-route="prepare">Prepare a form</a></li>
         <li><a href="#counties" data-route="counties">County courts</a></li>
         <li><a href="#faq" data-route="faq">FAQ</a></li>
         <li><a href="#news" data-route="news">News</a></li>
@@ -326,9 +356,47 @@ footer a{color:var(--muted)}
       <div class="form-filter" id="form-filter" role="group" aria-label="Filter forms"></div>
       <div class="form-cards" id="form-cards"></div>
       <p class="muted" style="margin-top:16px;font-size:.9rem">Descriptions are general information, not advice about which form to use. Form list as published at <a href="https://gaprobate.gov/standard-forms/" rel="noopener" target="_blank">gaprobate.gov/standard-forms</a>; last checked December 11, 2026.</p>
-      <h2 style="margin-top:48px">Help completing your forms</h2>
-      <p class="narrow">Our guided form help walks you through each question in plain language, flags the attachments your county expects (death certificate, will original, consents, affidavits), and gives you a checklist to bring to the clerk's window.</p>
-      <a class="btn" href="#attorney" data-route="attorney">Request form help</a>
+      <h2 style="margin-top:48px">Prepare your forms</h2>
+      <p class="narrow">Our free form tool asks about your situation once and reuses your answers for any standard form. Based on what you enter, it suggests which forms match and suggests answers, such as who the heirs are, with the rule behind each suggestion. You decide what goes on the form. It produces a worksheet to copy onto the official form.</p>
+      <a class="btn" href="#prepare" data-route="prepare">Start the form tool</a>
+    </section>
+  </div>
+</div>
+
+<!-- PREPARE (form tool) -->
+<div class="page" id="page-prepare">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Prepare a form</h1>
+      <p class="muted narrow">Answer questions about your situation once, and the tool reuses them for any Georgia standard probate form. Based only on what you enter, it can suggest which forms fit and suggest answers, such as who the heirs are. You decide whether to use each suggestion. Your answers stay on this device; nothing is sent to us.</p>
+    </div>
+    <section style="padding-top:32px">
+      <div class="tool gate no-print" id="prep-gate">
+        <h2>Before you start</h2>
+        <label><input type="checkbox" class="ack"> I understand Georgia Probate Forms is not a law firm and does not give legal advice. Using this tool does not create an attorney-client relationship with anyone.</label>
+        <label><input type="checkbox" class="ack"> I understand the tool may suggest forms and answers based on what I enter. Suggestions are automated, are not legal advice, and may be wrong for my situation. The choices are mine.</label>
+        <label><input type="checkbox" class="ack"> I will review, accept, edit, or reject every suggestion, and I am responsible for every answer on my form.</label>
+        <label><input type="checkbox" class="ack"> No person will review my answers or my completed form. I am responsible for its accuracy and for filing it correctly.</label>
+        <button class="btn" id="prep-start" disabled>Start</button>
+      </div>
+      <div id="prep-app" hidden>
+        <div class="prep-grid">
+          <div class="tool no-print">
+            <h2>Your situation</h2>
+            <p class="muted" style="font-size:.92rem">Fill in what applies. Answers are saved on this device as you type. <button class="linkbtn" id="prep-clear">Clear all my answers</button></p>
+            <div id="prep-mods"></div>
+          </div>
+          <div>
+            <div class="tool no-print">
+              <h2>Forms that match your answers</h2>
+              <div id="prep-suggest"></div>
+              <div class="field"><label for="prep-form">Form to prepare</label><select id="prep-form"></select><span class="hint">You can choose any standard form, whether or not it was suggested.</span></div>
+            </div>
+            <div class="tool" id="prep-formpanel"></div>
+          </div>
+        </div>
+        <div id="prep-sheet" hidden></div>
+      </div>
     </section>
   </div>
 </div>
@@ -416,6 +484,7 @@ footer a{color:var(--muted)}
       <li><a href="#guides" data-route="guides">Guides</a></li>
       <li><a href="#tools" data-route="tools">Deadline tools</a></li>
       <li><a href="#forms" data-route="forms">Forms</a></li>
+        <li><a href="#prepare" data-route="prepare">Prepare a form</a></li>
       <li><a href="#counties" data-route="counties">County courts</a></li>
     </ul></div>
     <div><ul>
@@ -587,7 +656,8 @@ const FORM_CATS={all:"All",est:"Estates",grd:"Guardianship and conservatorship",
 const STANDARD_FORMS = [{"id": "gpcsf-1","cat": "gen","num": "GPCSF 1","title": "General Instructions","desc": "Instructions from the Council of Probate Court Judges that apply to every standard form: how to fill them out, sign, and file them.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-1-General-Instructions.pdf","matter": null},{"id": "gpcsf-2","cat": "est","num": "GPCSF 2","title": "Petition for Temporary Letters of Administration","desc": "Asks the court to appoint a temporary administrator to protect estate property until a permanent personal representative is appointed.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-2-Petition-for-Temporary-Letters-of-Administration.pdf","matter": "estate"},{"id": "gpcsf-3","cat": "est","num": "GPCSF 3","title": "Petition for Letters of Administration","desc": "Asks the court to appoint an administrator for the estate of someone who died without a will.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-3-Petition-for-Letters-of-Administration.pdf","matter": "estate"},{"id": "gpcsf-4","cat": "est","num": "GPCSF 4","title": "Petition to Probate Will in Common Form","desc": "Asks the court to admit a will without notice to the heirs. Faster, but heirs can challenge it for up to four years.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-4-Petition-to-Probate-Will-in-Common-Form.pdf","matter": "estate"},{"id": "gpcsf-5","cat": "est","num": "GPCSF 5","title": "Petition to Probate Will in Solemn Form","desc": "Asks the court to admit a will after notice to the heirs. Once granted, it is conclusive as to heirs who were served.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-5-Petition-to-Probate-Will-in-Solemn-Form.pdf","matter": "estate"},{"id": "gpcsf-7","cat": "est","num": "GPCSF 7","title": "Petition to Probate Will in Solemn Form and for Letters of Administration with Will Annexed","desc": "Used when there is a will but no named executor is able or willing to serve, so the court appoints an administrator to carry out the will.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-7-Petition-to-Probate-Will-in-Solemn-Form-and-for-Letters-of-Administration-with-Will-Annexed.pdf","matter": "estate"},{"id": "gpcsf-8","cat": "est","num": "GPCSF 8","title": "Petition for Letters of Administration with Will Annexed – Will Previously Probated","desc": "Asks the court to appoint an administrator when the will has already been probated but no executor is serving.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-8-Petition-for-Letters-of-Administration-with-Will-Annexed-Will-Previously-Probated.pdf","matter": "estate"},{"id": "gpcsf-9","cat": "est","num": "GPCSF 9","title": "Petition for Order Declaring No Administration Necessary","desc": "Asks the court to confirm that no administration is needed, generally when the estate owes no debts (or creditors consent) and the heirs agree on the division.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-9-Petition-for-Order-Declaring-No-Administration-Necessary.pdf","matter": "estate"},{"id": "gpcsf-10","cat": "est","num": "GPCSF 10","title": "Petition for Year's Support","desc": "Asks the court to set aside property for the support of a surviving spouse and minor children for the year after a death.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-10-Petition-for-Years-Support.pdf","matter": "years"},{"id": "gpcsf-13","cat": "est","num": "GPCSF 13","title": "Petition of Personal Representative for Leave to Sell Property","desc": "Asks the court for permission to sell estate property when the personal representative doesn't already have that power.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-13-Petition-of-Personal-Representative-for-Leave-to-Sell-Property.pdf","matter": "post"},{"id": "gpcsf-17","cat": "est","num": "GPCSF 17","title": "Petition for Leave to Convey or Encumber Property Previously Set Aside as Year's Support","desc": "Asks the court for permission to sell or mortgage property that was awarded as Year's Support.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-17-Petition-for-Leave-to-Convey-or-Encumber-Property-Previously-Set-Aside-as-Years-Support.pdf","matter": "years"},{"id": "gpcsf-18","cat": "est","num": "GPCSF 18","title": "Petition for Presumption of Death of Missing Individual Believed to be Dead","desc": "Asks the court to declare that a missing person is presumed dead so their estate can be handled.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-18-Petition-for-Declaration-of-Death-of-Missing-Individual-Believed-to-be-Dead.pdf","matter": "estate"},{"id": "gpcsf-21","cat": "est","num": "GPCSF 21","title": "Bond of Administrators, Conservators & Executors, Etc.","desc": "The bond a personal representative or conservator posts, with a surety, when the court requires one.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-21-Bond-of-Administrators-Conservators-Executors-Etc..pdf","matter": "post"},{"id": "gpcsf-32","cat": "est","num": "GPCSF 32","title": "Petition by Personal Representative for Waiver of Bond and/or Grant of Certain Powers","desc": "Asks the court to waive bond, reports, or statements, or to grant additional powers, usually with the heirs' consent.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-32-Petition-by-Personal-Representative-for-Waiver-of-Bond-Waiver-of-Reports-Waiver-of-Stateme.pdf","matter": "estate"},{"id": "gpcsf-33","cat": "est","num": "GPCSF 33","title": "Petition for Discharge of Personal Representative","desc": "Asks the court to release the personal representative from office once the estate is fully administered.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-33-Petition-for-Discharge-of-Personal-Representative.pdf","matter": "post"},{"id": "gpcsf-71","cat": "est","num": "GPCSF 71","title": "Petition for Leave to Sell Perishable Property by Personal Representative","desc": "Asks the court for permission to quickly sell estate property that will spoil or lose value.","url": "https://gaprobate.gov/wp-content/uploads/2025/08/GPCSF71_0721.pdf","matter": "post"},{"id": "gpcsf-72","cat": "est","num": "GPCSF 72","title": "Petition for Determination of Right of Disposition of Remains of a Decedent","desc": "Asks the court to decide who has the right to control burial or cremation when that is disputed or unclear.","url": "https://gaprobate.gov/wp-content/uploads/2025/08/GPCSF72_0721.pdf","matter": "estate"},{"id": "gpcsf-11","cat": "grd","num": "GPCSF 11","title": "Petition for the Appointment of an Emergency Guardian and/or Conservator for a Proposed Ward","desc": "Asks for a short-term emergency appointment when an adult faces an immediate and substantial risk of harm.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-11-Petition-for-the-Appointment-of-an-Emergency-Guardian-and-or-Conservator-for-a-Proposed-Ward.pdf","matter": "guard-adult"},{"id": "gpcsf-12","cat": "grd","num": "GPCSF 12","title": "Petition for the Appointment of a Guardian and/or Conservator for a Proposed Ward","desc": "Asks the court to appoint a guardian, a conservator, or both for an adult who may not be able to make or communicate important decisions.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-12-Petition-for-the-Appointment-of-a-Guardian-and-or-Conservator-for-a-Proposed-Ward.pdf","matter": "guard-adult"},{"id": "gpcsf-14","cat": "grd","num": "GPCSF 14","title": "Petition of Conservator for Leave to Sell Property or Rent, Lease or Otherwise Dispose of Property","desc": "Asks the court for permission for a conservator to sell, rent, or lease a ward's property.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-14-Petition-of-Conservator-for-Leave-to-Sell-Property-or-Rent-Lease-or-Otherwise-Dispose-of-Property.pdf","matter": "cons-adult"},{"id": "gpcsf-15","cat": "grd","num": "GPCSF 15","title": "Petition for Leave to Sell Perishable Property by Conservator","desc": "Asks the court for permission for a conservator to quickly sell a ward's property that will spoil or lose value.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-15-Petition-for-Leave-to-Sell-Perishable-Property-by-Conservator.pdf","matter": "cons-adult"},{"id": "gpcsf-19","cat": "grd","num": "GPCSF 19","title": "Petition to Compromise Doubtful Claim of Minor/Adult Ward","desc": "Asks the court to approve settling a disputed claim belonging to a minor or adult ward, such as an injury claim.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-19-Petition-to-Compromise-Doubtful-Claim-of-Minor-Adult-Ward.pdf","matter": "cons-minor"},{"id": "gpcsf-20","cat": "grd","num": "GPCSF 20","title": "Petition for Leave to Encroach on Corpus","desc": "Asks the court for permission for a conservator to spend principal, not just income, from a ward's estate.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-20-Petition-for-Leave-to-Encroach-on-Corpus-1.pdf","matter": "cons-adult"},{"id": "gpcsf-22","cat": "grd","num": "GPCSF 22","title": "Petition to Establish Custodial Account for Minor or Incapacitated Adult","desc": "Asks the court to place funds in a custodial account for a minor or incapacitated adult instead of appointing a conservator, where the law allows.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-22-Petition-to-Establish-Custodial-Account-for-Minor-or-Incapacitated-Adult.pdf","matter": "cons-minor"},{"id": "gpcsf-28","cat": "grd","num": "GPCSF 28","title": "Petition for Temporary Letters of Guardianship of Minor","desc": "Asks the court to appoint a temporary guardian for a child, usually with the parents' consent.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-28-Petition-for-Temporary-Letters-of-Guardianship-of-Minor.pdf","matter": "guard-minor"},{"id": "gpcsf-29","cat": "grd","num": "GPCSF 29","title": "Petition for Permanent Letters of Guardianship of Minor","desc": "Asks the court to appoint a permanent guardian for a child, with notice to the parents.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-29-Petition-for-Permanent-Letters-of-Guardianship-of-Minor.pdf","matter": "guard-minor"},{"id": "gpcsf-30","cat": "grd","num": "GPCSF 30","title": "Petition for Letters of Conservatorship of Minor","desc": "Asks the court to appoint a conservator to manage property or money belonging to a child.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-30-Petition-for-Letters-of-Conservatorship-of-Minor.pdf","matter": "cons-minor"},{"id": "gpcsf-34","cat": "grd","num": "GPCSF 34","title": "Petition of Conservator for Final Settlement of Accounts and Discharge from Office and Liability","desc": "Asks the court to approve a conservator's final accounting and release them from office.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-34-Petition-of-Conservator-for-Final-Settlement-of-Accounts-and-Discharge-from-Office-and-Liability.pdf","matter": "post"},{"id": "gpcsf-36","cat": "grd","num": "GPCSF 36","title": "Petition for the Appointment of a Temporary Medical Consent Guardian","desc": "Asks for a short-term guardian with authority only to make medical consent decisions for an adult who can't consent.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-36-Petition-for-the-Appointment-of-a-Temporary-Medical-Consent-Guardian-for-a-Proposed-Medical.pdf","matter": "guard-adult"},{"id": "gpcsf-54","cat": "grd","num": "GPCSF 54","title": "Service upon Minor or Adult Ward through Service Upon Guardian","desc": "Used to serve legal papers on a minor or adult ward by serving their guardian.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-54-Service-upon-Minor-or-Adult-Ward-through-Service-Upon-Guardian.pdf","matter": "post"},{"id": "gpcsf-58","cat": "grd","num": "GPCSF 58","title": "Adult Conservatorship Inventory and Asset Management Plan","desc": "The conservator's inventory of an adult ward's property and plan for managing it, filed after appointment.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-58-Adult-Conservatorship-Inventory-and-Asset-Management-Plan.pdf","matter": "cons-adult"},{"id": "gpcsf-59","cat": "grd","num": "GPCSF 59","title": "Minor Conservator Inventory and Asset Management Plan","desc": "The conservator's inventory of a child's property and plan for managing it, filed after appointment.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-59-Minor-Conservator-Inventory-and-Asset-Management-Plan.pdf","matter": "cons-minor"},{"id": "gpcsf-65","cat": "grd","num": "GPCSF 65","title": "Petition for Termination of Guardianship/Conservatorship and Restoration of Rights","desc": "Asks the court to end a guardianship or conservatorship and restore the ward's rights.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-65-Petition-for-Termination-of-Guardianship-Conservatorship-and-Restoration-of-Rights.pdf","matter": "guard-adult"},{"id": "supplement-1","cat": "sup","num": "Supplement 1","title": "Determination by Court that a Person May Act as Guardian or Appointment of Guardian Ad Litem","desc": "Used when a minor or incapacitated person involved in a case needs someone to act for them, or a guardian ad litem.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-Supplement-1-May-Act-as-Guardian-or-Appointment-of-Guardian-Ad-Litem.pdf","matter": null},{"id": "supplement-2","cat": "sup","num": "Supplement 2","title": "Appointment of Special Process Server","desc": "Asks the court to appoint a specific person to deliver legal papers.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-Supplement-2-Appointment-of-Special-Process-Server.pdf","matter": null},{"id": "supplement-3","cat": "sup","num": "Supplement 3","title": "Certificate of Service","desc": "A sworn statement showing who was sent or given copies of a filing, and how.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-Supplement-3-Certificate-of-Service.pdf","matter": null},{"id": "supplement-4","cat": "sup","num": "Supplement 4","title": "Guardian/Conservator/Personal Representative Oath","desc": "The oath a guardian, conservator, executor, or administrator takes before letters issue.","url": "https://gaprobate.gov/wp-content/uploads/2023/04/GPCSF-Supplement-4-Guardian-Conservator-Personal-Representative-Oath-2.pdf","matter": null},{"id": "supplement-5","cat": "sup","num": "Supplement 5","title": "Supplement to Petition Seeking Appointment as Testamentary Guardian","desc": "Used with a petition when a parent's will names a guardian for a child.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/Supplement-5-Final-2017-6-30-17.pdf","matter": "guard-minor"},{"id": "supplement-6","cat": "sup","num": "Supplement 6","title": "Interrogatories to Witness to Will","desc": "Written questions answered by a witness to a will, used when the will is not self-proved.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/Supplement-6-Final-2017-6-30-17.pdf","matter": "estate"},{"id": "gpcsf-53","cat": "sup","num": "GPCSF 53","title": "Commission to Administer Oath","desc": "Authorizes someone outside the court, such as an official in another state, to administer an oath for a case.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-53-Commission-to-Administer-Oath.pdf","matter": null},{"id": "gpcsf-70","cat": "sup","num": "GPCSF 70","title": "Certificate in Accordance with Uniform Probate Court Rule 5.9(D)","desc": "A certificate required by Uniform Probate Court Rule 5.9(D). Check the rule and the form's instructions for when it applies.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-70-Certificate-in-Accordance-with-Uniform-Probate-Court-Rule-5.9-D.pdf","matter": null},{"id": "gpcsf-31","cat": "oth","num": "GPCSF 31","title": "Application for Permit to Conduct Public Fireworks Display","desc": "Not a probate estate form: probate courts also issue permits for public fireworks displays.","url": "https://gaprobate.gov/wp-content/uploads/2024/04/GPCSF-31-Application-for-Permit-to-Conduct-Public-Fireworks-Display.pdf","matter": null}];
 let formCat="all";
 $("#form-filter").innerHTML=Object.keys(FORM_CATS).filter(c=>c==="all"||STANDARD_FORMS.some(f=>f.cat===c)).map(c=>`<button type="button" data-c="${c}" aria-pressed="${c==="all"}">${esc(FORM_CATS[c])}</button>`).join("");
-function renderFormCards(){$("#form-cards").innerHTML=STANDARD_FORMS.filter(f=>formCat==="all"||f.cat===formCat).map(f=>`<article class="form-card" id="${f.id}"><div class="num">${esc(f.num)}</div><h3>${esc(f.title)}</h3><p>${esc(f.desc)}</p><div class="links"><a href="${f.url}" target="_blank" rel="noopener">Official form (PDF)</a>${f.matter&&MATTERS[f.matter]?`<a href="#guides/${f.matter}">Guide: ${esc(MATTERS[f.matter].title)}</a>`:""}<a href="#forms/${f.id}" aria-label="Link to ${esc(f.num)}">Link</a></div></article>`).join("");}
+function hasTool(id){try{return !!FS[id]}catch(e){return false}}
+function renderFormCards(){$("#form-cards").innerHTML=STANDARD_FORMS.filter(f=>formCat==="all"||f.cat===formCat).map(f=>`<article class="form-card" id="${f.id}"><div class="num">${esc(f.num)}</div><h3>${esc(f.title)}</h3><p>${esc(f.desc)}</p><div class="links"><a href="${f.url}" target="_blank" rel="noopener">Official form (PDF)</a>${f.matter&&MATTERS[f.matter]?`<a href="#guides/${f.matter}">Guide: ${esc(MATTERS[f.matter].title)}</a>`:""}${hasTool(f.id)?`<a href="#prepare/${f.id}">Prepare this form</a>`:""}<a href="#forms/${f.id}" aria-label="Link to ${esc(f.num)}">Link</a></div></article>`).join("");}
 $("#form-filter").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;formCat=b.dataset.c;$("#form-filter").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderFormCards();});
 renderFormCards();
 function showFormCard(id){const f=STANDARD_FORMS.find(x=>x.id===id);if(!f)return false;
@@ -633,6 +703,222 @@ $("#faq-body").innerHTML=`<h2>General</h2><div class="faq-group">${general.map(q
 $("#a-submit").addEventListener("click",()=>{
   $("#a-result").innerHTML=`<div class="notice"><b>Online requests aren't open yet.</b> Nothing you entered was sent or saved. Check back soon, or use the guides and county pages in the meantime.</div>`;});
 
+
+/* ===== form tool: answers stay in this browser (localStorage); suggestions use only the user's own entries ===== */
+const PREP_KEY="gpf-tool-v1";
+let S={};try{S=JSON.parse(localStorage.getItem(PREP_KEY))||{}}catch(e){S={}}
+S.children=S.children||[];S.property=S.property||[];
+const prepSave=()=>{try{localStorage.setItem(PREP_KEY,JSON.stringify(S))}catch(e){}};
+const YN=["","Yes","No"];
+const MODS={
+  pet:{t:"You (the petitioner)",f:[["pet_name","Your full name"],["pet_addr","Your address"],["pet_phone","Phone"],["pet_email","Email"],["pet_rel","Your relationship to the person the case is about"]]},
+  dec:{t:"Person who died",f:[["dec_name","Full legal name"],["dec_dod","Date of death","date"],["dec_county","County where they lived","county"],["dec_addr","Last address"]]},
+  will:{t:"Will",f:[["will","Did they leave a will?","sel",["","Yes","No","Not sure"]],["will_date","Date of the will","date"],["will_selfproved","Is the will self-proved (signed with a notarized witness affidavit)?","sel",["","Yes","No","Not sure"]],["exec_name","Executor named in the will"],["exec_able","Is that executor able and willing to serve?","sel",YN],["will_probated","Has the will already been probated?","sel",["","No","Yes"]]]},
+  fam:{t:"Family of the person who died",f:[["spouse","Surviving spouse's full name (blank if none)"],["spouse_addr","Spouse's address"]],list:"children",after:[["parents","Living parents, if there is no spouse or child (names, separated by commas)"],["siblings","Brothers and sisters, if there is no spouse, child, or parent (names, separated by commas)"]]},
+  debts:{t:"Debts and agreement",f:[["debts","Does the estate owe any debts?","sel",["","No","Yes","Not sure"]],["creditors_consent","If yes, have all creditors agreed in writing?","sel",YN],["heirs_agree","Do all heirs agree on how the property will be divided?","sel",["","Yes","No","Not sure"]]]},
+  prop:{t:"Property",list:"property"},
+  pr:{t:"Proposed personal representative",f:[["pr_name","Name of the person who will serve"],["pr_addr","Their address"]]},
+  ward:{t:"Guardianship: the child or adult",f:[["ward_name","Full name"],["ward_dob","Date of birth","date"],["ward_adult","Is this person 18 or older?","sel",YN],["ward_addr","Address"],["ward_parents","Parents' names and addresses (for a child)","area"],["ward_parents_consent","For a child: do both living parents consent?","sel",["","Yes","No","Not applicable"]],["ward_has_property","Does this person have money or property that needs managing?","sel",YN],["ward_emergency","Is there an immediate risk of serious harm?","sel",YN],["ward_medical_only","Is the only need consent to medical treatment?","sel",YN]]},
+  case:{t:"Existing case",f:[["case_no","Estate or case number"],["case_county","Probate court county","county"],["fid_name","Name of the executor, administrator, guardian, or conservator"],["fid_role","Their role","sel",["","Executor","Administrator","Conservator","Guardian"]],["letters_date","Date letters were issued","date"]]}
+};
+const LISTS={
+  children:{t:"Children (include adult children, and any child who died before the parent)",cols:[["name","Name"],["dob","Date of birth","date"],["addr","Address"],["status","Status","sel",["Living","Died before the parent"]]]},
+  property:{t:"Property items",cols:[["desc","Description"],["value","Estimated value"],["legal","Legal description, for real estate"]]}
+};
+const X=(k,l,t,o)=>[k,l,t,o];
+const FS={
+ "gpcsf-2":{m:["pet","dec","fam","pr","prop"],h:1,x:[X("temp_reason","Why temporary letters are needed, in your words","area")]},
+ "gpcsf-3":{m:["pet","dec","fam","debts","pr","prop"],h:1,pr:1},
+ "gpcsf-4":{m:["pet","dec","will","pr"],pr:1},
+ "gpcsf-5":{m:["pet","dec","will","fam","pr"],h:1,pr:1},
+ "gpcsf-7":{m:["pet","dec","will","fam","pr"],h:1,pr:1,x:[X("exec_unable_reason","Why the named executor cannot serve","area")]},
+ "gpcsf-8":{m:["pet","dec","will","fam","pr","case"],h:1,pr:1},
+ "gpcsf-9":{m:["pet","dec","fam","debts","prop"],h:1,x:[X("division","The division the heirs agreed to","area")]},
+ "gpcsf-10":{m:["pet","dec","fam","prop"],y:1,x:[X("ys_people","People the Year's Support is for","area"),X("ys_request","Property or amount you are requesting","area"),X("tax_comm","Tax commissioner(s) of the county where the property is located")]},
+ "gpcsf-13":{m:["case","pet","fam","prop"],h:1,x:[X("sale_item","Property to be sold"),X("sale_terms","Proposed price and terms","area"),X("sale_type","Private or public sale","sel",["","Private","Public"])]},
+ "gpcsf-17":{m:["case","pet","prop"],x:[X("convey_terms","What you want to do (sell or mortgage) and the terms","area")]},
+ "gpcsf-18":{m:["pet","fam"],h:1,t:3,x:[X("missing_name","Missing person's full name"),X("missing_since","Last seen or heard from","date"),X("search","What has been done to find them","area")]},
+ "gpcsf-21":{m:["case"],x:[X("surety","Surety company or individual sureties"),X("bond_amt","Bond amount set by the court")]},
+ "gpcsf-32":{m:["case","fam"],h:1,x:[X("powers","Waivers and powers requested","area")]},
+ "gpcsf-33":{m:["case","fam"],h:1,x:[X("admin_summary","How the estate was administered and distributed","area")]},
+ "gpcsf-71":{m:["case"],x:[X("perishable","Perishable property and why it will lose value","area")]},
+ "gpcsf-72":{m:["pet","dec"],t:3,x:[X("claimants","Other people claiming the right to decide","area"),X("remains_wishes","Known wishes of the person who died","area")]},
+ "gpcsf-11":{m:["pet","ward"],t:3,x:[X("emergency_facts","Facts showing an immediate risk of harm","area"),X("evaluation","Evaluation or affidavit you have","area")]},
+ "gpcsf-12":{m:["pet","ward"],t:3,x:[X("alternatives","Less restrictive alternatives tried or considered","area"),X("evaluation","Evaluation or affidavit you have","area"),X("nominee","Person proposed to serve")]},
+ "gpcsf-14":{m:["case","ward","prop"],x:[X("sale_terms","Proposed sale, rental, or lease terms","area")]},
+ "gpcsf-15":{m:["case","ward"],x:[X("perishable","Perishable property and why it will lose value","area")]},
+ "gpcsf-19":{m:["case","ward"],t:3,x:[X("claim","The claim","area"),X("settlement","Proposed settlement terms","area")]},
+ "gpcsf-20":{m:["case","ward"],x:[X("budget","Amount of principal needed and why","area")]},
+ "gpcsf-22":{m:["pet","ward"],x:[X("funds","Funds to be placed in the account"),X("custodian","Proposed custodian")]},
+ "gpcsf-28":{m:["pet","ward"],x:[X("nominee","Person proposed to serve as guardian")]},
+ "gpcsf-29":{m:["pet","ward"],x:[X("nominee","Person proposed to serve as guardian"),X("custody","Who has custody of the child now","area")]},
+ "gpcsf-30":{m:["pet","ward","prop"],x:[X("nominee","Person proposed to serve as conservator")]},
+ "gpcsf-34":{m:["case","ward"],x:[X("final_acct","Final accounting summary","area")]},
+ "gpcsf-36":{m:["pet","ward"],t:3,x:[X("medical_facts","Medical decision that needs consent","area")]},
+ "gpcsf-54":{m:["case","ward"],x:[X("service","Papers to be served, and how","area")]},
+ "gpcsf-58":{m:["case","ward","prop"],x:[X("plan","Asset management plan","area")]},
+ "gpcsf-59":{m:["case","ward","prop"],x:[X("plan","Asset management plan","area")]},
+ "gpcsf-65":{m:["case","ward","pet"],t:3,x:[X("changed","What has changed since the appointment","area")]},
+ "supplement-1":{m:["case"],x:[X("gal_person","Minor or incapacitated person involved"),X("gal_proposed","Person proposed to act for them")]},
+ "supplement-2":{m:["case"],x:[X("server","Proposed process server"),X("to_serve","People to be served","area")]},
+ "supplement-3":{m:["case"],x:[X("served","People served, method, and date","area")]},
+ "supplement-4":{m:["case"]},
+ "supplement-5":{m:["will","ward"],x:[X("test_guardian","Guardian named in the will")]},
+ "supplement-6":{m:["dec","will"],x:[X("witness","Witness's name and address")]},
+ "gpcsf-53":{m:["case"],x:[X("commissioner","Person who will administer the oath"),X("affiant","Person taking the oath")]},
+ "gpcsf-70":{m:["case"],x:[X("rule59","Facts for the Rule 5.9(D) certificate","area")]}
+};
+const formById=id=>STANDARD_FORMS.find(f=>f.id===id);
+
+function inputHtml(k,label,type,opts,val,attr){
+  const v=val==null?"":val;const id="pf-"+attr.replace(/[^a-z0-9]/gi,"-");
+  let ctl;
+  if(type==="sel")ctl=`<select id="${id}" ${attrStr(attr)}>${opts.map(o=>`<option${o===v?" selected":""}>${esc(o)}</option>`).join("")}</select>`;
+  else if(type==="county")ctl=`<select id="${id}" ${attrStr(attr)}><option value=""></option>${COUNTIES.map(c=>`<option value="${esc(c)}"${c===v?" selected":""}>${esc(c)} County</option>`).join("")}</select>`;
+  else if(type==="area")ctl=`<textarea id="${id}" rows="3" ${attrStr(attr)}>${esc(v)}</textarea>`;
+  else ctl=`<input id="${id}" type="${type==="date"?"date":"text"}" value="${esc(v)}" ${attrStr(attr)}>`;
+  return `<div class="field"><label for="${id}">${esc(label)}</label>${ctl}</div>`;
+}
+function attrStr(a){const p=a.split(":");return p.length===1?`data-k="${p[0]}"`:`data-list="${p[0]}" data-i="${p[1]}" data-c="${p[2]}"`;}
+function listHtml(name){const L=LISTS[name];const rows=S[name];
+  return `<p style="font-weight:600;margin:6px 0">${esc(L.t)}</p><div data-listbox="${name}">${rows.map((r,i)=>`<div class="prep-list-row">${L.cols.map(c=>inputHtml(c[0],c[1],c[2],c[3],r[c[0]]||(c[2]==="sel"?c[3][0]:""),`${name}:${i}:${c[0]}`)).join("")}<button type="button" data-del="${name}:${i}">Remove</button></div>`).join("")}</div><button type="button" class="linkbtn" data-add="${name}">+ Add ${name==="children"?"a child":"an item"}</button>`;}
+function renderMods(){
+  const need=new Set(FS[S.form]?FS[S.form].m:["pet","dec","will","fam","debts"]);const hasForm=!!FS[S.form];
+  $("#prep-mods").innerHTML=Object.keys(MODS).map(key=>{const M=MODS[key];
+    return `<details class="prep-mod" data-mod="${key}"${need.has(key)?" open":""}><summary>${esc(M.t)}${hasForm&&need.has(key)?' <span class="muted" style="font:500 .8rem var(--sans)">used by this form</span>':""}</summary><div style="color:inherit">${(M.f||[]).map(f=>inputHtml(f[0],f[1],f[2],f[3],S[f[0]],f[0])).join("")}${M.list?listHtml(M.list):""}${(M.after||[]).map(f=>inputHtml(f[0],f[1],f[2],f[3],S[f[0]],f[0])).join("")}</div></details>`;}).join("");
+}
+
+/* ---------- suggestion logic (inputs: this user's entries + published rules) ---------- */
+const d=s=>s?new Date(s+"T12:00:00"):null;
+function ageOn(dob,on){const b=d(dob);if(!b)return null;let a=on.getFullYear()-b.getFullYear();const m=on.getMonth()-b.getMonth();if(m<0||(m===0&&on.getDate()<b.getDate()))a--;return a;}
+function minorChildren(){const ref=d(S.dec_dod)||new Date();return S.children.filter(c=>(c.status||"Living")==="Living"&&c.name&&c.dob&&ageOn(c.dob,ref)<18);}
+function suggestForms(){const r=[];
+  if(S.will==="Yes"){
+    if(S.will_probated==="Yes"){if(S.exec_able==="No")r.push(["gpcsf-8","The will was already probated and the named executor can't serve."]);}
+    else if(S.exec_able==="No")r.push(["gpcsf-7","You said there is a will but the named executor can't serve."]);
+    else if(S.exec_able==="Yes"){r.push(["gpcsf-5","You said there is a will and the executor can serve. Solemn form gives notice to the heirs and is final as to those served."]);r.push(["gpcsf-4","Same answers. Common form is quicker but can be challenged for up to four years."]);}
+  }
+  if(S.will==="No"){
+    const noDebt=S.debts==="No"||(S.debts==="Yes"&&S.creditors_consent==="Yes");
+    if(noDebt&&S.heirs_agree==="Yes")r.push(["gpcsf-9","You said there is no will, no unpaid debts (or creditors agree), and the heirs agree on the division (O.C.G.A. § 53-2-40)."]);
+    else if(S.debts||S.heirs_agree)r.push(["gpcsf-3","You said there is no will, and there are debts or the heirs don't all agree, so an administrator is usually appointed."]);
+  }
+  const mc=minorChildren();
+  if(S.dec_dod&&(S.spouse||mc.length))r.push(["gpcsf-10",`You entered ${[S.spouse?"a surviving spouse":"",mc.length?mc.length+" child"+(mc.length>1?"ren":"")+" under 18 at the date of death":""].filter(Boolean).join(" and ")}, who may qualify for Year's Support (O.C.G.A. § 53-3-1).`]);
+  if(S.ward_name){
+    if(S.ward_adult==="Yes"){
+      if(S.ward_emergency==="Yes")r.push(["gpcsf-11","You said an adult faces an immediate risk of serious harm."]);
+      if(S.ward_medical_only==="Yes")r.push(["gpcsf-36","You said the only need is consent to medical treatment."]);
+      else r.push(["gpcsf-12","You entered an adult who may need a guardian or conservator."]);
+    }else if(S.ward_adult==="No"){
+      r.push(S.ward_parents_consent==="Yes"?["gpcsf-28","You entered a child whose living parents consent, which fits temporary guardianship."]:["gpcsf-29","You entered a child whose parents do not both consent, which fits permanent guardianship with notice to the parents."]);
+      if(S.ward_has_property==="Yes")r.push(["gpcsf-30","You said the child has money or property that needs managing."]);
+    }
+  }
+  const seen=new Set();return r.filter(x=>!seen.has(x[0])&&seen.add(x[0]));
+}
+const frac=(n,dn)=>dn===1?"all":`${n}/${dn}`;
+function suggestHeirs(){
+  const kids=S.children.filter(c=>c.name&&(c.status||"Living")==="Living");
+  const pre=S.children.filter(c=>c.name&&c.status==="Died before the parent");
+  const list=s=>(s||"").split(",").map(x=>x.trim()).filter(Boolean);
+  let out=[],why="";
+  if(S.spouse&&(kids.length||pre.length)){const k=kids.length+pre.length;
+    if(k+1<=3){out=[[S.spouse,"spouse",frac(1,k+1)],...kids.map(c=>[c.name,"child",frac(1,k+1)])];}
+    else{out=[[S.spouse,"spouse","1/3"],...kids.map(c=>[c.name,"child",`2/${3*k}`])];}
+    why="You entered a surviving spouse and children. The spouse and children share equally, but the spouse never receives less than one-third (O.C.G.A. § 53-2-1(c)(1)).";}
+  else if(S.spouse){out=[[S.spouse,"spouse","all"]];why="You entered a surviving spouse and no children, so the spouse is the sole heir (O.C.G.A. § 53-2-1(c)(1)).";}
+  else if(kids.length||pre.length){const k=kids.length+pre.length;out=kids.map(c=>[c.name,"child",frac(1,k)]);why="You entered children and no surviving spouse, so the children share equally (O.C.G.A. § 53-2-1(c)(2)).";}
+  else if(list(S.parents).length){const p=list(S.parents);out=p.map(n=>[n,"parent",frac(1,p.length)]);why="You entered no spouse or children, so living parents share equally (O.C.G.A. § 53-2-1(c)(3)).";}
+  else if(list(S.siblings).length){const p=list(S.siblings);out=p.map(n=>[n,"sibling",frac(1,p.length)]);why="You entered no spouse, children, or parents, so brothers and sisters share equally (O.C.G.A. § 53-2-1(c)(4)).";}
+  return {out,why,pre};
+}
+function warnings(id){const w=[];const dod=d(S.dec_dod);
+  if(dod&&dod>new Date())w.push("The date of death you entered is in the future.");
+  if(["gpcsf-3","gpcsf-9","gpcsf-2"].includes(id)&&S.will==="Yes")w.push("You said there is a will. This form is generally for estates without a probated will; forms 4, 5, or 7 match your answers.");
+  if(["gpcsf-4","gpcsf-5","gpcsf-7"].includes(id)&&S.will==="No")w.push("You said there is no will, but this form is for probating a will.");
+  if(id==="gpcsf-7"&&S.exec_able==="Yes")w.push("You said the named executor can serve. This form is for when no executor can serve.");
+  if(id==="gpcsf-9"&&S.debts==="Yes"&&S.creditors_consent!=="Yes")w.push("You said the estate owes debts and creditors haven't all agreed. This form generally requires no debts or creditor consent.");
+  if(id==="gpcsf-9"&&S.heirs_agree&&S.heirs_agree!=="Yes")w.push("You said the heirs don't all agree. This form requires an agreed division.");
+  if(id==="gpcsf-28"&&S.ward_parents_consent==="No")w.push("You said the parents don't both consent. Temporary guardianship generally requires parental consent; form 29 matches your answers.");
+  if(["gpcsf-28","gpcsf-29","gpcsf-30"].includes(id)&&S.ward_adult==="Yes")w.push("You said this person is 18 or older. This form is for minors.");
+  if(["gpcsf-11","gpcsf-12","gpcsf-36"].includes(id)&&S.ward_adult==="No")w.push("You said this person is under 18. This form is for adults.");
+  if(id==="gpcsf-10"&&dod){const due=new Date(dod);due.setMonth(due.getMonth()+24);const days=Math.round((due-new Date())/864e5);
+    if(days<0)w.push(`The 24-month filing deadline (O.C.G.A. § 53-3-5(c)) passed on ${due.toLocaleDateString()}. This is a point where people commonly consult an attorney.`);
+    else if(days<90)w.push(`The 24-month filing deadline (O.C.G.A. § 53-3-5(c)) is ${due.toLocaleDateString()}, ${days} days from today.`);}
+  if(id==="gpcsf-10"&&!S.spouse&&!minorChildren().length&&S.dec_name)w.push("You haven't entered a surviving spouse or a child under 18. Year's Support is only for them.");
+  S.children.forEach((c,i)=>{if(c.dob&&dod&&d(c.dob)>dod)w.push(`Child ${i+1}'s date of birth is after the date of death.`)});
+  return w;}
+
+/* ---------- right side ---------- */
+function renderSuggest(){const s=suggestForms();
+  $("#prep-suggest").innerHTML=s.length?`<div class="sugg"><span class="tag">💡 Suggested from your answers</span><div class="prep-pick">${s.map(([id,why])=>{const f=formById(id);return `<div><a href="#prepare/${id}">${esc(f.num)}: ${esc(f.title)}</a><div class="why">${esc(why)}</div></div>`}).join("")}</div><div class="why">These are automated suggestions based only on what you entered, not legal advice. The choice is yours.</div></div>`:`<p class="muted">Answer the questions about the will, family, and debts (or about the child or adult, for guardianship) to see forms that match. You can also pick any form below.</p>`;}
+function renderFormPanel(){const f=formById(S.form);const spec=FS[S.form];const P=$("#prep-formpanel");
+  if(!f||!spec){P.innerHTML=`<p class="muted">Choose a form to see its questions and suggestions.</p>`;return;}
+  P.innerHTML=`<div class="num" style="font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--marigold)">${esc(f.num)}</div><h2 style="margin-top:4px">${esc(f.title)}</h2>
+  <p class="muted" style="font-size:.93rem">${esc(f.desc)} <a href="${f.url}" target="_blank" rel="noopener">Official form (PDF)</a></p>
+  ${spec.t===3?`<div class="tier3"><b>People commonly hire a lawyer for this.</b> This petition involves decisions about a person's rights or disputed facts. You can prepare it yourself, but consider talking to a Georgia probate attorney. <a href="#attorney">Find an attorney</a></div>`:""}
+  <div id="prep-dyn"></div>
+  ${(spec.x||[]).map(x=>inputHtml(x[0],x[1],x[2],x[3],S[x[0]],x[0])).join("")}
+  ${spec.h?inputHtml("heirs_text","Heirs at law (name, relationship, share): your list","area",null,S.heirs_text,"heirs_text"):""}
+  <div class="no-print" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="prep-print">Print worksheet</button><a class="btn ghost" href="${f.url}" target="_blank" rel="noopener">Open official form</a></div>
+  <p class="muted" style="font-size:.85rem;margin-top:12px">The worksheet lists your answers in the order this form uses them, so you can copy them onto the official form. Sign the form's verification in front of a notary or the probate clerk, not before.</p>`;
+  renderDyn();}
+function renderDyn(){const spec=FS[S.form];const box=$("#prep-dyn");if(!box||!spec)return;let h="";
+  warnings(S.form).forEach(w=>h+=`<div class="warn">${esc(w)}</div>`);
+  const missing=spec.m.filter(m=>(MODS[m].f||[]).every(f=>!S[f[0]])&&!(MODS[m].list&&S[MODS[m].list].length));
+  if(missing.length)h+=`<p class="muted" style="font-size:.92rem">This form also uses: ${missing.map(m=>`<button class="linkbtn" data-open="${m}">${esc(MODS[m].t)}</button>`).join(", ")}.</p>`;
+  if(spec.pr&&!S.pr_name){let who=null,why="";
+    if(S.will==="Yes"&&S.exec_able==="Yes"&&S.exec_name){who=S.exec_name;why="You entered a will naming this executor, who is able to serve.";}
+    else if(S.pet_name){who=S.pet_name;why="You are the petitioner and entered no other nominee.";}
+    if(who)h+=`<div class="sugg"><span class="tag">💡 Suggested from your answers</span><div>Personal representative: <b>${esc(who)}</b></div><div class="why">${esc(why)}</div><button class="linkbtn" data-accept-pr="${esc(who)}">Use this</button></div>`;}
+  if(spec.h){const r=suggestHeirs();
+    if(r.out.length){const txt=r.out.map(x=>`${x[0]} (${x[1]}), ${x[2]}`).join("\n");
+      h+=`<div class="sugg${S.heirs_text===txt?" accepted":""}"><span class="tag">💡 Suggested from your answers</span><div>Heirs at law if there were no will:</div><ul>${r.out.map(x=>`<li>${esc(x[0])}, ${esc(x[1])}: ${esc(x[2])}</li>`).join("")}</ul><div class="why">${esc(r.why)}</div>${r.pre.length?`<div class="why"><b>Not included:</b> ${r.pre.map(c=>esc(c.name)).join(", ")} died first. Their own children, if any, take their share (O.C.G.A. § 53-2-1(c)(1)). Add those names yourself.</div>`:""}${S.heirs_text===txt?`<div class="why">Added to your list below.</div>`:`<button class="linkbtn" data-accept-heirs>Use this list (you can edit it below)</button>`}</div>`;}
+    else if(spec.h)h+=`<p class="muted" style="font-size:.92rem">Enter the family of the person who died to get a suggested heirs list.</p>`;}
+  if(spec.y){const mc=minorChildren();const ppl=[S.spouse?`${S.spouse} (surviving spouse)`:"",...mc.map(c=>`${c.name} (minor child, born ${c.dob})`)].filter(Boolean);
+    if(ppl.length){const txt=ppl.join("\n");h+=`<div class="sugg"><span class="tag">💡 Suggested from your answers</span><div>Year's Support is for:</div><ul>${ppl.map(p=>`<li>${esc(p)}</li>`).join("")}</ul><div class="why">Year's Support is for the surviving spouse and children under 18 (O.C.G.A. § 53-3-1(c)).</div>${S.ys_people===txt?`<div class="why">Added below.</div>`:`<button class="linkbtn" data-accept-ys>Use this</button>`}</div>`;}
+    if(S.dec_dod){const due=d(S.dec_dod);due.setMonth(due.getMonth()+24);h+=`<p class="muted" style="font-size:.92rem">Filing deadline from your date of death: <b>${due.toLocaleDateString()}</b> (24 months, O.C.G.A. § 53-3-5(c)).</p>`;}}
+  box.innerHTML=h;}
+function setVal(k,v){S[k]=v;prepSave();document.querySelectorAll(`[data-k="${k}"]`).forEach(e=>e.value=v);renderDyn();}
+
+/* ---------- worksheet ---------- */
+function buildSheet(){const f=formById(S.form);const spec=FS[S.form];const row=(l,v)=>`<tr><th style="width:42%">${esc(l)}</th><td>${v?esc(v).replace(/\n/g,"<br>"):'<span class="muted">(blank)</span>'}</td></tr>`;
+  let h=`<div class="sheet"><h2>Worksheet: ${esc(f.num)}, ${esc(f.title)}</h2><p>Prepared ${new Date().toLocaleDateString()} with the Georgia Probate Forms tool. Copy these answers onto the official form: ${esc(f.url)}</p>`;
+  spec.m.forEach(m=>{const M=MODS[m];h+=`<h3>${esc(M.t)}</h3><table>${(M.f||[]).map(x=>row(x[1],S[x[0]])).join("")}${(M.after||[]).map(x=>row(x[1],S[x[0]])).join("")}</table>`;
+    if(M.list){const L=LISTS[M.list];h+=S[M.list].length?`<table><tr>${L.cols.map(c=>`<th>${esc(c[1])}</th>`).join("")}</tr>${S[M.list].map(r=>`<tr>${L.cols.map(c=>`<td>${esc(r[c[0]]||(c[2]==="sel"?c[3][0]:""))}</td>`).join("")}</tr>`).join("")}</table>`:`<p class="muted">No ${M.list} entered.</p>`;}});
+  if((spec.x||[]).length||spec.h){h+=`<h3>Form-specific answers</h3><table>${(spec.x||[]).map(x=>row(x[1],S[x[0]])).join("")}${spec.h?row("Heirs at law",S.heirs_text):""}</table>`;}
+  const w=warnings(S.form);if(w.length)h+=`<h3>Check these before filing</h3><ul>${w.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+  h+=`<p style="margin-top:18px;font-size:.85rem">Legal information, not legal advice. Suggestions were generated automatically from the answers above and were accepted or edited by the person who prepared this worksheet. Georgia Probate Forms is not a law firm and did not review these answers.</p></div>`;
+  return h;}
+
+/* ---------- wiring ---------- */
+const prepFormSel=$("#prep-form");
+prepFormSel.add(new Option("Choose a form",""));
+STANDARD_FORMS.filter(f=>FS[f.id]).forEach(f=>prepFormSel.add(new Option(`${f.num}: ${f.title}`,f.id)));
+function prepRender(){prepFormSel.value=S.form||"";renderMods();renderSuggest();renderFormPanel();}
+function prepShow(){const ok=sessionStorage.getItem("gpf-ack")==="1";$("#prep-gate").hidden=ok;$("#prep-app").hidden=!ok;if(ok)prepRender();}
+document.querySelectorAll("#prep-gate .ack").forEach(b=>b.addEventListener("change",()=>{$("#prep-start").disabled=![...document.querySelectorAll("#prep-gate .ack")].every(x=>x.checked)}));
+$("#prep-start").addEventListener("click",()=>{sessionStorage.setItem("gpf-ack","1");prepShow();});
+prepFormSel.addEventListener("change",()=>{location.hash=prepFormSel.value?"#prepare/"+prepFormSel.value:"#prepare";});
+function onPrepInput(e){const t=e.target;
+  if(t.dataset.k){S[t.dataset.k]=t.value;}
+  else if(t.dataset.list){S[t.dataset.list][+t.dataset.i][t.dataset.c]=t.value;}
+  else return;
+  prepSave();renderSuggest();renderDyn();}
+["input","change"].forEach(ev=>{$("#prep-mods").addEventListener(ev,onPrepInput);$("#prep-formpanel").addEventListener(ev,onPrepInput);});
+$("#prep-mods").addEventListener("click",e=>{const a=e.target.dataset.add,del=e.target.dataset.del;
+  if(a){S[a].push({});prepSave();renderMods();}
+  if(del){const [n,i]=del.split(":");S[n].splice(+i,1);prepSave();renderMods();renderSuggest();renderDyn();}});
+$("#prep-formpanel").addEventListener("click",e=>{const t=e.target;
+  if(t.id==="prep-print"){$("#prep-sheet").innerHTML=buildSheet();$("#prep-sheet").hidden=false;window.print();$("#prep-sheet").hidden=true;}
+  if(t.dataset.open){const m=document.querySelector(`[data-mod="${t.dataset.open}"]`);if(m){m.open=true;m.scrollIntoView({behavior:"smooth"});}}
+  if(t.dataset.acceptPr!==undefined){setVal("pr_name",t.dataset.acceptPr);if(t.dataset.acceptPr===S.pet_name&&!S.pr_addr)setVal("pr_addr",S.pet_addr||"");}
+  if(t.dataset.acceptHeirs!==undefined){const r=suggestHeirs();setVal("heirs_text",r.out.map(x=>`${x[0]} (${x[1]}), ${x[2]}`).join("\n"));}
+  if(t.dataset.acceptYs!==undefined){const mc=minorChildren();setVal("ys_people",[S.spouse?`${S.spouse} (surviving spouse)`:"",...mc.map(c=>`${c.name} (minor child, born ${c.dob})`)].filter(Boolean).join("\n"));}});
+renderFormCards();
+$("#prep-clear").addEventListener("click",()=>{if(confirm("Clear every answer saved on this device?")){S={children:[],property:[]};prepSave();prepRender();}});
+
 /* routing */
 function route(){const h=(location.hash||"#home").slice(1).split("/");let p=h[0]||"home";let cardId=null;
   if(!document.getElementById("page-"+p))p="home";
@@ -641,6 +927,7 @@ function route(){const h=(location.hash||"#home").slice(1).split("/");let p=h[0]
   if(p==="guides")renderGuide(h[1]||currentGuide);
   if(p==="forms"){if(h[1]&&MATTERS[h[1]])fm.value=h[1];renderForms();if(h[1]&&STANDARD_FORMS.some(f=>f.id===h[1]))cardId=h[1];}
   if(p==="attorney"&&h[1]&&MATTERS[h[1]])am.value=h[1];
+  if(p==="prepare"){if(h[1]&&FS[h[1]]){S.form=h[1];prepSave();}prepShow();}
   $("#mainnav").classList.remove("open");$(".menu-btn").setAttribute("aria-expanded","false");
   window.scrollTo(0,0);if(cardId)showFormCard(cardId);}
 window.addEventListener("hashchange",route);

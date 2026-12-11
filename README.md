@@ -10,3 +10,10 @@ Static site served by GitHub Pages from the `main` branch root.
 - `CNAME` (added when a custom domain is set) holds the domain name.
 
 Legal information, not legal advice. Georgia Probate Forms is not a law firm.
+
+## Form tool (`#prepare`)
+
+- Interactive tool for every standard form except GPCSF 1 (instructions) and GPCSF 31 (fireworks). Form definitions live in `FS` in `index.html`, keyed by the same ids as `STANDARD_FORMS`.
+- Answers are saved only in the visitor's browser (`localStorage` key `gpf-tool-v1`); nothing is sent to a server.
+- Suggestions (forms, heirs at law under O.C.G.A. § 53-2-1, personal representative, Year's Support recipients and deadline) use only the visitor's own entries and are applied only when the visitor clicks to use them.
+- Output is a printable worksheet to copy onto the official PDF.
