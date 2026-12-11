@@ -754,7 +754,7 @@ COUNTIES.forEach(c=>{$("#county").add(new Option(c+" County",cslug(c)));$("#a-co
 function countyHTML(r){
   const tel=r.phone?`<a href="tel:${r.phone.replace(/[^0-9]/g,"")}">${esc(r.phone)}</a>`:pending;
   const web=r.website?`<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(hostOf(r.website))}</a>`:`<span class="muted">No court website listed</span>`;
-  const srcs=[[r.court_info_source,"Council of Probate Court Judges directory"],[r.efile_source,"E-filing"],[r.legal_organ_source,"Legal organ"],[r.population_source,"Population and county seat"]].filter(x=>x[0]);
+  const srcs=[[r.court_info_source,r.council_url?"Council of Probate Court Judges directory":"Court contacts"],[r.efile_source,"E-filing"],[r.legal_organ_source,"Legal organ"],[r.population_source,"Population and county seat"]].filter(x=>x[0]);
   return `<div class="county-card" id="c-${r.slug}"><h2>${esc(r.county)} County Probate Court</h2>
   <p>${r.judge?`<span class="badge">Court contacts checked ${esc(r.last_verified||"")}</span>`:`<span class="badge warn">Research in progress</span>`}</p>
   <dl class="dl">

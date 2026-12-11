@@ -293,7 +293,12 @@
  },
  "Heard": {
   "legal_organ": "The News and Banner (Franklin) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
-  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf",
+  "phone": "(706) 675-3353",
+  "website": "http://www.heardcountyga.com/probate.html",
+  "address": "215 East Court Square, Room 3, Franklin, GA 30217 (mailing: PO Box 478)",
+  "court_info_source": "https://www.courtreference.com/courts/7117/probate-court-of-heard-county",
+  "notes": "Not listed in the Council of Probate Court Judges directory when checked. Phone and address are from a third-party court directory; the judge's name is not yet verified."
  },
  "Henry": {
   "legal_organ": "Henry Herald (McDonough) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
@@ -337,7 +342,12 @@
  },
  "Lamar": {
   "legal_organ": "The Herald-Gazette (Barnesville) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
-  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf"
+  "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf",
+  "council_url": "",
+  "court_info_source": "https://lamarcountyga.com/?p=797",
+  "address": "326 Thomaston Street, Barnesville, GA 30204",
+  "hours": "Mon to Thu 8:00 am to 4:30 pm; Fri 8:00 am to 4:00 pm (per the county website)",
+  "notes": "Not listed in the Council of Probate Court Judges directory when checked; contacts are from Lamar County's own website."
  },
  "Lanier": {
   "legal_organ": "The Lanier County Advocate (Lakeland) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
