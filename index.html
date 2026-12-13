@@ -752,11 +752,11 @@ const pending=`<span class="muted">Not yet verified. Call the court to confirm.<
 const dd=v=>v?esc(v):pending;
 COUNTIES.forEach(c=>{$("#county").add(new Option(c+" County",cslug(c)));$("#a-county").add(new Option(c+" County",c));});
 function countyHTML(r){
-  const tel=r.phone?`<a href="tel:${r.phone.replace(/[^0-9]/g,"")}">${esc(r.phone)}</a>`:pending;
+  const tel=r.phone==="TBD"?"TBD":r.phone?`<a href="tel:${r.phone.replace(/[^0-9]/g,"")}">${esc(r.phone)}</a>`:pending;
   const web=r.website?`<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(hostOf(r.website))}</a>`:`<span class="muted">No court website listed</span>`;
   const srcs=[[r.court_info_source,r.council_url?"Council of Probate Court Judges directory":"Court contacts"],[r.efile_source,"E-filing"],[r.legal_organ_source,"Legal organ"],[r.population_source,"Population and county seat"]].filter(x=>x[0]);
   return `<div class="county-card" id="c-${r.slug}"><h2>${esc(r.county)} County Probate Court</h2>
-  <p>${r.judge?`<span class="badge">Court contacts checked ${esc(r.last_verified||"")}</span>`:`<span class="badge warn">Research in progress</span>`}</p>
+  <p>${r.judge&&r.judge!=="TBD"?`<span class="badge">Court contacts checked ${esc(r.last_verified||"")}</span>`:`<span class="badge warn">Some details TBD</span>`}</p>
   <dl class="dl">
    <dt>Probate judge</dt><dd>${dd(r.judge)}</dd>
    <dt>Chief clerk</dt><dd>${dd(r.chief_clerk)}</dd>
@@ -777,8 +777,8 @@ function showCounty(sl){const r=CBY[sl];const sel=$("#county");
   if(!r){sel.value="";$("#county-card").innerHTML="";return;}
   sel.value=r.slug;$("#county-card").innerHTML=countyHTML(r);}
 $("#county").addEventListener("change",e=>{location.hash=e.target.value?"#counties/"+e.target.value:"#counties";});
-$("#county-grid").innerHTML=COUNTIES.map(c=>{const r=CBY[c]||{};return `<li><a href="#counties/${cslug(c)}">${esc(c)}</a>${r.judge?"":` <span class="pend">(in progress)</span>`}</li>`}).join("");
-$("#county-progress").textContent=`Court contacts checked for ${CD.filter(r=>r.judge).length} of 159 counties. The rest are being added.`;
+$("#county-grid").innerHTML=COUNTIES.map(c=>{const r=CBY[c]||{};return `<li><a href="#counties/${cslug(c)}">${esc(c)}</a></li>`}).join("");
+$("#county-progress").textContent=`Court contacts checked for ${CD.filter(r=>r.judge&&r.judge!=="TBD").length} of 159 counties. Details marked TBD haven't been confirmed yet.`;
 
 /* deadline tools */
 const fmt=d=>d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});

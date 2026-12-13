@@ -1,157 +1,157 @@
-Fulton|Judge Kenya Johnson|Myles Braxton|(404) 612-4640|https://fultoncountyga.gov/inside-fulton-county/fulton-county-departments/probate-court|fulton-county-probate-court
-Gwinnett|Judge Christopher A. Ballar|Jenny Mitchell|(770) 822-8350|https://www.gwinnettcourts.com/probate/|gwinnett-county-probate-court
-Cobb|Judge Kelli L. Wolk|Jennifer Ritchey|(770) 528-1900|https://www.cobbcounty.org/courts/probate-court|cobb-county-probate-court
-DeKalb|Judge Bedelia Hargrove|Aisha Success|(404) 371-2601|https://dekalbprobatega.com/|dekalb-county-probate-court
-Chatham|Judge Thomas C. Bordeaux, Jr.|Wendy Williamson|(912) 652-7264|https://courts.chathamcountyga.gov/Probate|chatham-county-probate-court
-Cherokee|Judge Keith Wood|John Cline|(678) 493-6160|https://www.cherokeega.com/probate-court/|cherokee-county-probate-court
-Clayton|Judge Atha Pryor|Katherine Reeves|(770) 477-3299|https://www.claytoncountyga.gov/government/courts/probate-court/|clayton-county-probate-court
-Forsyth|Judge Daisy Weeks-Marisko|Abigail Hanft|(770) 781-2140|https://www.forsythco.com/Departments-Offices/Probate-Court|forsyth-county-probate-court
-Henry|Judge Kelley S. Powell|Kayla Norris|(770) 288-7600|https://henrycountyprobatecourt.com/|henry-county-probate-court
-Hall|Judge Patty Walters Laine|||https://www.hallcounty.org/484/Probate-Court|hall-county-probate-court
-Paulding|Judge Angela Jackson|Rhonda Bone|(770) 443-7541|https://www.paulding.gov/182/Probate-Court|paulding-county-probate-court
-Barrow|Judge Amy Whitlock|Stacy Stephany|(770) 307-3045||barrow-county-probate-court
-Houston|Judge Kristy Harris|Kim Willson|(478) 218-4710|https://www.houstoncountyga.org/government/probate-court.cms|houston-county-probate-court
-Columbia|Judge Alice Padgett||(706) 312-7254|https://www.columbiacountyga.gov/county/courts/probate-court|columbia-county-probate-court
-Coweta|Judge Carrie B. Markham|Kim Schmitz|(770) 254-2640|https://www.coweta.ga.us/government/courts/probate-2020|coweta-county-probate-court
-Bibb|Judge Sarah S. Harris|Elizabeth Whidby|(478) 621-6494|https://www.maconbibb.us/probate-court/|macon-bibb-county-probate-court
-Douglas|Judge Valerie Vie|Bonnie Fasick|(770) 920-7249||douglas-county-probate-court
-Carroll|Judge Edith F. Haney|Melissa Cosey|(770) 830-5840|https://www.carrollcountyga.com/748/Probate-Court|carroll-county-probate-court
-Clarke|Judge Susan Schaffer|Susan Huff|(706) 613-3320|https://www.accgov.com/228/Probate-Court|athens-clarke-county-probate-court
-Newton|Judge Melanie M. Bell|Marcia Wynne|(770) 784-2045|https://www.alcovycircuit.com/courts/probate-courts/newton-probate-court/52-courts/probate-courts/|newton-county-probate-court
-Fayette|Judge Angela Landgaard|Lynn Crittenden|(770) 716-4220|https://www.fayettecountyga.gov/courts/probate_court/|fayette-county-probate-court
-Lowndes|Judge Burke Sherwood|Shelley McLeod|(229) 671-2650|https://www.lowndescounty.com/207/Probate-Court|lowndes-county-probate-court
-Bartow|Judge W. Blake Scoggins|Ashley Bohn|(770) 387-5075|https://www.bartowcountyga.gov/departments/courts/probate_court.php|bartow-county-probate-court
-Walton|Judge Bruce E. Wright||(770) 267-1345|https://www.waltoncountyga.gov/320/Probate-Court|walton-county-probate-court
-Whitfield|Judge Sheri H. Blevins|Samantha Splawn|(706) 275-7400|https://www.whitfieldcountyga.com/pc/probcourt.htm|whitfield-county-probate-court
-Floyd|Judge Steven R. Burkhalter|Lisa Horton||https://www.floydcountyga.gov/probate-court|floyd-county-probate-court
-Jackson|Judge Sherry C. Moore|Jennifer Ledford|(706) 387-6275|https://www.jacksoncountygov.com/308/Probate-Court|jackson-county-probate-court
-Rockdale|Judge Gary Washington||(770) 278-7700|https://rockdalecountyga.gov/county-departments/court-services/probate-court/|rockdale-county-probate-court
-Glynn|Judge Kelly Lanier|Heather Jacobs|(912) 554-7231|https://www.glynncounty.org/138/Probate-Court|glynn-county-probate-court
-Richmond|Judge Stacy Johnson|Joy Daniels|(706) 821-2434|https://www.augustaga.gov/197/Probate-Court|richmond-county-probate-court
-Muscogee|Judge Marc E. D'Antonio|Brooke Bolstad|(706) 653-4333|https://www.columbusga.gov/probate/|muscogee-county-probate-court
-Bulloch|Judge Lorna G. DeLoach|Letticia Videa|(912) 489-8749|https://bullochcounty.net/government/departments-f-to-p/probate-court/|bulloch-county-probate-court
-Dougherty|Judge Leisa Blount||(229) 431-2102|https://www.dougherty.ga.us/public-safety/judicial/probate-court/|dougherty-county-probate-court
-Effingham|Judge David Zittrauer|April Baca|(912) 754-2112|https://www.effinghamcounty.org/150/Probate-Court|effingham-county-probate-court
-Troup|Judge Debbie Wade|Karen Tucker|(706) 883-1610|https://www.troupcountyga.gov/Courts/Probate|troup-county-probate-court
-Spalding|Judge Kay Perdue||(770) 467-4341|https://www.spaldingcounty.com/judicial/probate-court/|spalding-county-probate-court
-Liberty|Judge Nancy K. Aspinwall||(912) 876-3635|https://www.libertycountyga.com/171/Probate-Court|liberty-county-probate-court
-Walker|Judge Christy J. Anderson|Shannon Aters|(706) 638-2852|https://walkercountyga.gov/residents/probate-court/|walker-county-probate-court
-Catoosa|Judge Jeffrey Dean Hullender|Elizabeth Brown|(706) 935-3511|https://www.catoosa.com/departments/view-all-departments/courts/probate-court|catoosa-county-probate-court
-Gordon|Judge John R. Parker|Cristina Davis|(706) 629-7314|https://gordoncounty.org/departments/probate-court/|gordon-county-probate-court
-Camden|Judge Robert C. Sweatt, Jr.|Penny Miller|(912) 576-3785|https://www.co.camden.ga.us/246/Probate-Court|camden-county-probate-court
-Bryan|Judge Billy D. Reynolds|Marcia Wells|(912) 653-3856|https://www.bryancountyga.org/government/courts/probate-court|bryan-county-probate-court
-Laurens|Judge Genola Jackson|Gail Belflower|(478) 272-2566|https://www.laurenscoga.org/198/Probate-Court|laurens-county-probate-court
-Habersham|Judge Pamela F. Wooley|Melanie Benfield|(706) 839-0320|https://www.habershamga.com/probatecourt.cfm|habersham-county-probate-court
-Colquitt|Judge Wesley J. Lewis|Jennifer Blakley|(229) 616-7415||colquitt-county-probate-court
-Thomas|Judge Josh Smith||(229) 225-4116|https://thomascountyboc.org/probate-court|thomas-county-probate-court
-Polk|Judge Robert E. Brooks Jr.|Shayne Green|(770) 749-2128|https://www.polkga.org/probate-court|polk-county-probate-court
-Oconee|Judge Mike Hunsinger|Ginny King|(706) 769-3936|https://www.oconeecounty.com/311/Probate-Court|oconee-county-probate-court
-Coffee|Judge Beverly Johns|Yesica Arias|(912) 384-5213|https://qpublic.net/ga/coffee/index-pc.html|coffee-county-probate-court
-Baldwin|Judge Todd Blackwell|Corchetta Bell|(478) 445-4791|https://www.baldwincountyga.com/courts-probate|baldwin-county-probate-court
-Tift|Judge Suzanne Carter Johnson|Rhonda Green|(229) 386-7914|http://www.tiftcounty.org/government/courts/probate_court.php|tift-county-probate-court
-Murray|Judge John Waters|Cintya Torres|(706) 695-3812|https://www.murraycountyga.org/95/Probate-Court|murray-county-probate-court
-Harris|Judge Thomas Lakes||(706) 628-5038|https://harrisprobate.com/|harris-county-probate-court
-Pickens|Judge David W. Lindsey|Stephanie Duncan|(706) 253-8755|https://pickensgacourts.org/probate-court-judges-and-clerks/|pickens-county-probate-court
-Ware|Judge Janet Thrift|Tonya Carter|(912) 287-4315|http://www.warecounty.com/ProbateCourt.aspx|ware-county-probate-court
-Lumpkin|Judge Michael A. Chastain|Shelley Wilson|(706) 864-3847|https://www.lumpkincounty.gov/218/Probate-Court|lumpkin-county-probate-court
-Dawson|Judge Jennifer Burt|Tammy Chester|(706) 344-3580|https://www.dawsoncounty.org/courts/page/dawson-county-probate-court|dawson-county-probate-court
-Lee|Judge Melanie Rathel|Donna Brady|(229) 759-6005|http://www.lee.ga.us/courts/probate.html|lee-county-probate-court
-Gilmer|Judge Scott C. Chastain|Tracey Teague|(706) 635-4763|https://gilmercounty-ga.gov/probate-judge/|gilmer-county-probate-court
-Haralson|Judge J. Edward Hulsey, Jr.||(770) 646-2008|https://www.haralsoncountyga.gov/probate-court.cfm|haralson-county-probate-court
-Madison|Judge Cody Cross|Jill Wright|(706) 795-6365|https://madisoncountyprobatecourtga.us|madison-county-probate-court
-Wayne|Judge Hope Cunningham||(912) 427-5940|https://www.waynecountyga.us/department/division.php?structureid=39|wayne-county-probate-court
-Monroe|Judge Donna S. Robins|Kristen Richardson|(478) 994-7036|https://www.monroecoga.org|monroe-county-probate-court
-Peach|Judge Kimberly A. Wilson|Katrina Corbin|(478) 825-2313|https://www.peachcounty.net/probate-court.cfm|peach-county-probate-court
-White|Judge Don Ferguson||(706) 865-4141|https://www.whitecountyga.gov/probate-court|white-county-probate-court
-Decatur|Judge Eric Landon Gay||(229) 248-3016|https://www.decaturcountyga.gov/departments-agencies/departments-agenciesprobatecourt/|decatur-county-probate-court
-Jones|Judge Lewis Patterson|Amanda Leslie|(478) 986-6668|https://www.jonescountyga.org/probate-court/|jones-county-probate-court
-Sumter|Judge Stephanie Bennett|Amethyst Hodges|(229) 928-4551|https://www.sumtercountyga.us/102/Probate-Court|sumter-county-probate-court
-Hart|Judge Merry Kirk|Nancy Stewart|(706) 376-2565|http://www.hartcountyga.gov/probate.html|hart-county-probate-court
-Upson|Judge Muffin Gibson||(706) 647-7015|https://www.upsoncountyga.org/183/Probate-Court|upson-county-probate-court
-Union|Judge Kristin Stanley||(706) 439-6006|http://www.unioncountyga.gov/courts/probate-court/|union-county-probate-court
-Stephens|Judge Christopher Stephens|Cindy Simmons|(706) 886-2828|https://stephenscountyga.gov/probate-court/|stephens-county-probate-court
-Toombs|Judge Tina S. Lindsey||(912) 526-8696|https://www.toombscountyga.gov/probate-court/|toombs-county-probate-court
-Butts|Judge Elizabeth H. Biles||(770) 775-8204|https://buttscountyga.com/courts/probate-court/|butts-county-probate-court
-Grady|Judge Denise Maddox||(229) 377-4621||grady-county-probate-court
-Fannin|Judge R. Scott Kiker|Jennifer Falls|(706) 632-3011|https://www.fannincountyga.com/probate-court/|fannin-county-probate-court
-Franklin|Judge Ken Eavenson|Stacey Stevens|(706) 384-2403|https://www.franklincountyga.gov/probate-court|franklin-county-probate-court
-Chattooga|Judge Gary Woods|Rebecca Duke|(706) 857-0709|https://chattoogacounty.org/204/Probate-Court|chattooga-county-probate-court
-Burke|Judge Ashley Moore, Jr.|Nicole Dykes|(706) 554-3000|https://burkecounty-ga.gov/departments/probate-court|burke-county-probate-court
-Tattnall|Judge Tara Finnerty||(912) 557-6719|https://www.tattnallcountyga.com/probate-court.cfm|tattnall-county-probate-court
-Putnam|Judge Brandy Huskins|Lisa McMillan|(706) 485-5476|http://www.putnamprobate.com/|putnam-county-probate-court
-Emanuel|Judge Chase Sherrod||(478) 237-7091|https://www.emanuelco-ga.gov/170/Probate-Court|emanuel-county-probate-court
-Morgan|Judge Charles Wesley Merritt, Jr.||(706) 343-6500|https://www.morganga.org/219/Probate-Court|morgan-county-probate-court
-McDuffie|Judge Valerie A. Burley|Lora Hadden|(706) 595-2114|https://www.thomson-mcduffie.gov/courts-probate|mcduffie-county-probate-court
-Long|Judge Teresa L. Odum|Tonda L. Bierly|(912) 545-2131|https://sites.google.com/site/longcountyprobatecourt/|long-county-probate-court
-Meriwether|Judge John D. Rasnick|Shannon Neely|(706) 672-4952||meriwether-county-probate-court
-Greene|Judge Russell Wall|Donna Sidwell|(706) 453-3346|https://www.greenecountyga.gov/356/Probate-Court|greene-county-probate-court
-Banks|Judge Cameron Boswell|Vicki Dalton|(706) 677-6250|https://www.bankscountyga.org/probate-court|banks-county-probate-court
-Pike|Judge Ginny Blakeney|Sandy Mitchell|(770) 567-8734|https://pikeprobatecourt.com/|pike-county-probate-court
-Elbert|Judge Stephanie Perry Hewell|Cindie Floyd|(706) 283-2016|http://www.elbertga.us/probate-court.html|elbert-county-probate-court
-Dodge|Judge Al McCranie|Kay Collins|(478) 374-3775||dodge-county-probate-court
-Washington|Judge Russell A. Sheppard|Shelia Evans|(478) 552-3304|https://washingtoncountyga.gov/departments/probate-judge/|washington-county-probate-court
-Appling|Judge Gretchen Bailey|Ashley Griffis|(912) 367-8114||appling-county-probate-court
-Brantley|Judge Jonathan McMillian|Alli Brooks|(912) 462-5192||brantley-county-probate-court
-Pierce|Judge Moye Howard|Michelle Deal|(912) 449-2029|https://piercecountyga.gov/probate-court/|pierce-county-probate-court
-Mitchell|Judge Serless West-Robinson||(229) 336-2015|https://www.mitchellcountyga.net/probatecourt.html|mitchell-county-probate-court
-Worth|Judge Virginia Acord||(229) 776-8207|https://www.worthcountyboc.com/probate|worth-county-probate-court
-Crisp|Judge Amber Roberts||(229) 271-4731|https://crispcounty.com/probate-court|crisp-county-probate-court
-Berrien|Judge Christina S. Allen||(229) 686-5213|https://berriencountygeorgia.com/?page_id=36|berrien-county-probate-court
-Oglethorpe|Judge Kayla Grier||(706) 743-5350|https://www.oglethorpecountyga.gov/probate-court|oglethorpe-county-probate-court
-Cook|Judge Chase Daughtrey|Gail White|(229) 896-3941|https://cookcountyprobatecourt.com/|cook-county-probate-court
-Rabun|Judge Savannah Dixon||(706) 782-3614|https://rabuncounty.ga.gov/probatecourt|rabun-county-probate-court
-Ben Hill|Judge Melinda M. Stembridge||(229) 922-0246|https://www.benhillcounty-ga.gov/business-directory/wpbdp_tag/probate-court/|ben-hill-county-probate-court
-Dade|Judge Kerri Carter|Lynn Buffington|(706) 657-4414|https://www.dadecounty-ga.gov/164/Probate-Court|dade-county-probate-court
-Brooks|Judge Kathy Shiver||(229) 263-5567|https://www.brooksprobate.com/|brooks-county-probate-court
-Jeff Davis|Judge Jason Taylor||(912) 375-6626||jeff-davis-county-probate-court
-Jefferson|Judge Na'Quella Davis|Yolanda Walden|(478) 625-3258|https://www.jeffersoncountyga.gov/213/Probate-Court|jefferson-county-probate-court
-Screven|Judge Debbie C. Brown|Vickie Parker|(912) 564-2783||screven-county-probate-court
-Towns|Judge David Rogers|Karry Berrong|(706) 896-3467|http://www.townscountyga.org/magistrate-probate-judge.html|towns-county-probate-court
-Charlton|Judge Cheryl McMillan|Marquise Wise|(912) 496-2230|https://charltoncountyga.us/262/Probate-Magistrate-Court|charlton-county-probate-court
-Bleckley|Judge Jonathan R. Fordham||(478) 934-3204|https://www.bleckleyprobatecourt.com/|bleckley-county-probate-court
-Crawford|Judge Pamela L. Busbee|Wendy Odom|(478) 836-3313|https://www.crawfordcountyga.org/probate-court/|crawford-county-probate-court
-McIntosh|Judge Harold A. Webster, III|Dorothy Zorn|(912) 437-4888||mcintosh-county-probate-court
-Macon|Judge Thomas B. Martin|April Cross|(478) 472-7685||macon-county-probate-court
-Candler|Judge Tony Thompson||(912) 685-2357|https://www.candlerprobate.org/|candler-county-probate-court
-Telfair|Judge Michael Wesley||(229) 868-6038||telfair-county-probate-court
-Bacon|Judge Joe Boatright|Jennifer Cooper|(912) 632-7661||bacon-county-probate-court
-Evans|Judge Darin McCoy||(912) 739-4080|https://evanscounty.org/courts/probate-court/|evans-county-probate-court
-Early|Judge Will Caudill||(229) 723-3454||early-county-probate-court
-Pulaski|Judge Jeffrey W. Jones||(478) 783-2061|https://hawkinsville-pulaski.org/probate-court/|pulaski-county-probate-court
-Wilkes|Judge Thomas Charping|Becky Blackmon|(706) 678-2523|https://www.wilkescountyga.org/probate-court|wilkes-county-probate-court
-Johnson|Judge Jennifer Morris||(478) 864-3316|https://www.johnsonco.org/probate|johnson-county-probate-court
-Seminole|Judge Michael Jon Rogerson||(229) 524-5256||seminole-county-probate-court
-Irwin|Judge Ronnie L. McCurdy|Ann Kind|(229) 468-5138|https://irwincountyga.com/business-directory/578/probate-court/|irwin-county-probate-court
-Turner|Judge Penny E. Thomas|Jessica Conley|(229) 567-2151|http://turnercountygeorgia.com/departments/probate.html|turner-county-probate-court
-Atkinson|Judge Carol Geiger Durrance|Linda Davis|(912) 422-3552|https://atkinsoncounty.org/probate-and-magistrate-court/|atkinson-county-probate-and-magistrate-court
-Baker|Judge Angela Hendricks|Ruth Baird|(229) 734-3007||baker-county-probate-court
-Calhoun|Judge Annie Doris Holder|Juanita Dawson|(229) 849-2115||calhoun-county-probate-court
-Chattahoochee|Judge Joni Goodwin||(706) 989-3603||chattahoochee-county-probate-court
-Clay|Judge Mia Wallace|Sasha Owens|(229) 768-2445|https://www.claycountyga.net/probate-court-judge|clay-county-probate-court
-Clinch|Judge Tony Spradley|Casey Pittman|(912) 487-5523|https://clinchcountyga.gov/probate--magistrate-court.html|clinch-county-probate-court
-Echols|Judge Carlos L. Rodgers|Teri Laseter|(229) 559-7526|https://echolscountyga.com/departments/courts/|echols-county-probate-court
-Glascock|Judge Johnny Pearson|Kristin Daniel|(706) 598-3242|http://glascockcountyga.com/commissioners/countyoffices/courts/|glascock-county-probate-court
-Hancock|Judge Sabrina M. Lamar|Aja' Lewis|(706) 444-5746|https://hancockcountyga.gov/probate-court/|hancock-county-probate-court
-Jenkins|Judge Wanda P. Burke|Gail Chance|(478) 982-5581||jenkins-county-probate-court
-Lanier|Judge Victoria Jewell||(229) 482-3668|https://laniercountyboc.com/wp/probate-magistrate-courts/|lanier-county-probate-court
-Lincoln|Judge Leighton Taylor|Callie Edmunds|(706) 359-5528|https://www.lincolncountyga.com/probate-magistrate-court|lincoln-county-probate-court
-Marion|Judge Heather I. Stuart|Julie Taylor|(229) 649-5542|https://www.marioncountyga.org/by-department/probate-court/|marion-county-probate-court
-Miller|Judge Joshua L. Suggs|Elexus Miller|(229) 758-4110|http://www.millerprobatemagistrate.com/|miller-county-probate-court
-Montgomery|Judge Stacie Randolph||(912) 583-2681||montgomery-county-probate-court
-Quitman|Judge Matthew Self|Julia Floyd|(229) 334-2224|https://www.gqc-ga.org/Default.asp?ID=77&pg=Probate+%2F+Magistrate+Court|quitman-county-probate-court
-Randolph|Judge Tony C. Thompson|Rachel Bush|(229) 732-2671|https://www.randolphcountyga.com/probate-judge|randolph-county-probate-court
-Schley|Judge Kevin Devane|Sharon Miller|(229) 937-2905|https://schleycountyga.us/pages/courts|schley-county-probate-court
-Stewart|Judge Jimmy B. Brazier|Deborah Schroeder|(229) 838-4394||stewart-county-probate-court
-Talbot|Judge Shatara Powell||(706) 665-8866|https://talbotcountyga.org/content/probate_magistrate.php|talbot-county-probate-court
-Taliaferro|Judge Geraldine Fulton||(706) 456-2253|https://taliaferrocountyga.org/probate-judge/|taliaferro-county-probate-court
-Taylor|Judge Jennifer Williams||(478) 862-3357||taylor-county-probate-court
-Terrell|Judge Carol Speir|Cindy Thomas|(229) 995-5515|https://www.terrellcountycourthouse.com/page2.html|terrell-county-probate-court
-Treutlen|Judge Tiffany W. McLendon|Jackie Gressinger|(912) 529-4320|https://treutlencountygov.com/probate-magistrate-court/|treutlen-county-probate-court
-Twiggs|Judge Gary Nobles, Jr.||(478) 945-3390|https://www.twiggscounty.us/probate-court/|twiggs-county-probate-court
-Warren|Judge Jeremy Rachels|Meree Debeaugrine|(706) 465-2227|https://www.warrencountyga.com/probate-and-magistrate-court.html|warren-county-probate-court
-Webster|Judge J. H. Bankston|Terri Smith|(229) 828-3615|https://webstercountyga.org/judge/|webster-county-probate-court
-Wheeler|Judge Jolinda F. Harrelson|Brooke Mancini|(912) 568-7133||wheeler-county-probate-court
-Wilcox|Judge B. Shawn Rhodes|Melissa Parish|(229) 467-2220|https://www.wilcoxcountygeorgia.com/departments/probate.html|wilcox-county-probate-court
-Wilkinson|Judge Amanda Holder||(478) 946-2222|https://wilkinsoncounty.net/index.php/probate-court/|wilkinson-county-probate-court
-Jasper|Judge Andrea W. Brown|Debbie McVey|(706) 468-4903|https://jaspercountyga.org/probate/|jasper-county
-Lamar|Judge Kathryn B. Martin||(770) 358-5155|https://lamarcountyga.com/?p=797|lamar-county-probate-court
+Fulton|Judge Kenya Johnson|Myles Braxton|(404) 612-4640|https://fultoncountyga.gov/inside-fulton-county/fulton-county-departments/probate-court|fulton-county-probate-court|2026-12-11
+Gwinnett|Judge Christopher A. Ballar|Jenny Mitchell|(770) 822-8350|https://www.gwinnettcourts.com/probate/|gwinnett-county-probate-court|2026-12-11
+Cobb|Judge Kelli L. Wolk|Jennifer Ritchey|(770) 528-1900|https://www.cobbcounty.org/courts/probate-court|cobb-county-probate-court|2026-12-11
+DeKalb|Judge Bedelia Hargrove|Aisha Success|(404) 371-2601|https://dekalbprobatega.com/|dekalb-county-probate-court|2026-12-11
+Chatham|Judge Thomas C. Bordeaux, Jr.|Wendy Williamson|(912) 652-7264|https://courts.chathamcountyga.gov/Probate|chatham-county-probate-court|2026-12-11
+Cherokee|Judge Keith Wood|John Cline|(678) 493-6160|https://www.cherokeega.com/probate-court/|cherokee-county-probate-court|2026-12-11
+Clayton|Judge Atha Pryor|Katherine Reeves|(770) 477-3299|https://www.claytoncountyga.gov/government/courts/probate-court/|clayton-county-probate-court|2026-12-11
+Forsyth|Judge Daisy Weeks-Marisko|Abigail Hanft|(770) 781-2140|https://www.forsythco.com/Departments-Offices/Probate-Court|forsyth-county-probate-court|2026-12-11
+Henry|Judge Kelley S. Powell|Kayla Norris|(770) 288-7600|https://henrycountyprobatecourt.com/|henry-county-probate-court|2026-12-11
+Hall|Judge Patty Walters Laine|||https://www.hallcounty.org/484/Probate-Court|hall-county-probate-court|2026-12-11
+Paulding|Judge Angela Jackson|Rhonda Bone|(770) 443-7541|https://www.paulding.gov/182/Probate-Court|paulding-county-probate-court|2026-12-11
+Barrow|Judge Amy Whitlock|Stacy Stephany|(770) 307-3045||barrow-county-probate-court|2026-12-11
+Houston|Judge Kristy Harris|Kim Willson|(478) 218-4710|https://www.houstoncountyga.org/government/probate-court.cms|houston-county-probate-court|2026-12-11
+Columbia|Judge Alice Padgett||(706) 312-7254|https://www.columbiacountyga.gov/county/courts/probate-court|columbia-county-probate-court|2026-12-11
+Coweta|Judge Carrie B. Markham|Kim Schmitz|(770) 254-2640|https://www.coweta.ga.us/government/courts/probate-2020|coweta-county-probate-court|2026-12-11
+Bibb|Judge Sarah S. Harris|Elizabeth Whidby|(478) 621-6494|https://www.maconbibb.us/probate-court/|macon-bibb-county-probate-court|2026-12-11
+Douglas|Judge Valerie Vie|Bonnie Fasick|(770) 920-7249||douglas-county-probate-court|2026-12-11
+Carroll|Judge Edith F. Haney|Melissa Cosey|(770) 830-5840|https://www.carrollcountyga.com/748/Probate-Court|carroll-county-probate-court|2026-12-11
+Clarke|Judge Susan Schaffer|Susan Huff|(706) 613-3320|https://www.accgov.com/228/Probate-Court|athens-clarke-county-probate-court|2026-12-11
+Newton|Judge Melanie M. Bell|Marcia Wynne|(770) 784-2045|https://www.alcovycircuit.com/courts/probate-courts/newton-probate-court/52-courts/probate-courts/|newton-county-probate-court|2026-12-11
+Fayette|Judge Angela Landgaard|Lynn Crittenden|(770) 716-4220|https://www.fayettecountyga.gov/courts/probate_court/|fayette-county-probate-court|2026-12-11
+Lowndes|Judge Burke Sherwood|Shelley McLeod|(229) 671-2650|https://www.lowndescounty.com/207/Probate-Court|lowndes-county-probate-court|2026-12-11
+Bartow|Judge W. Blake Scoggins|Ashley Bohn|(770) 387-5075|https://www.bartowcountyga.gov/departments/courts/probate_court.php|bartow-county-probate-court|2026-12-11
+Walton|Judge Bruce E. Wright||(770) 267-1345|https://www.waltoncountyga.gov/320/Probate-Court|walton-county-probate-court|2026-12-11
+Whitfield|Judge Sheri H. Blevins|Samantha Splawn|(706) 275-7400|https://www.whitfieldcountyga.com/pc/probcourt.htm|whitfield-county-probate-court|2026-12-11
+Floyd|Judge Steven R. Burkhalter|Lisa Horton||https://www.floydcountyga.gov/probate-court|floyd-county-probate-court|2026-12-11
+Jackson|Judge Sherry C. Moore|Jennifer Ledford|(706) 387-6275|https://www.jacksoncountygov.com/308/Probate-Court|jackson-county-probate-court|2026-12-11
+Rockdale|Judge Gary Washington||(770) 278-7700|https://rockdalecountyga.gov/county-departments/court-services/probate-court/|rockdale-county-probate-court|2026-12-11
+Glynn|Judge Kelly Lanier|Heather Jacobs|(912) 554-7231|https://www.glynncounty.org/138/Probate-Court|glynn-county-probate-court|2026-12-11
+Richmond|Judge Stacy Johnson|Joy Daniels|(706) 821-2434|https://www.augustaga.gov/197/Probate-Court|richmond-county-probate-court|2026-12-11
+Muscogee|Judge Marc E. D'Antonio|Brooke Bolstad|(706) 653-4333|https://www.columbusga.gov/probate/|muscogee-county-probate-court|2026-12-11
+Bulloch|Judge Lorna G. DeLoach|Letticia Videa|(912) 489-8749|https://bullochcounty.net/government/departments-f-to-p/probate-court/|bulloch-county-probate-court|2026-12-11
+Dougherty|Judge Leisa Blount||(229) 431-2102|https://www.dougherty.ga.us/public-safety/judicial/probate-court/|dougherty-county-probate-court|2026-12-11
+Effingham|Judge David Zittrauer|April Baca|(912) 754-2112|https://www.effinghamcounty.org/150/Probate-Court|effingham-county-probate-court|2026-12-11
+Troup|Judge Debbie Wade|Karen Tucker|(706) 883-1610|https://www.troupcountyga.gov/Courts/Probate|troup-county-probate-court|2026-12-11
+Spalding|Judge Kay Perdue||(770) 467-4341|https://www.spaldingcounty.com/judicial/probate-court/|spalding-county-probate-court|2026-12-11
+Liberty|Judge Nancy K. Aspinwall||(912) 876-3635|https://www.libertycountyga.com/171/Probate-Court|liberty-county-probate-court|2026-12-11
+Walker|Judge Christy J. Anderson|Shannon Aters|(706) 638-2852|https://walkercountyga.gov/residents/probate-court/|walker-county-probate-court|2026-12-11
+Catoosa|Judge Jeffrey Dean Hullender|Elizabeth Brown|(706) 935-3511|https://www.catoosa.com/departments/view-all-departments/courts/probate-court|catoosa-county-probate-court|2026-12-11
+Gordon|Judge John R. Parker|Cristina Davis|(706) 629-7314|https://gordoncounty.org/departments/probate-court/|gordon-county-probate-court|2026-12-11
+Camden|Judge Robert C. Sweatt, Jr.|Penny Miller|(912) 576-3785|https://www.co.camden.ga.us/246/Probate-Court|camden-county-probate-court|2026-12-11
+Bryan|Judge Billy D. Reynolds|Marcia Wells|(912) 653-3856|https://www.bryancountyga.org/government/courts/probate-court|bryan-county-probate-court|2026-12-11
+Laurens|Judge Genola Jackson|Gail Belflower|(478) 272-2566|https://www.laurenscoga.org/198/Probate-Court|laurens-county-probate-court|2026-12-11
+Habersham|Judge Pamela F. Wooley|Melanie Benfield|(706) 839-0320|https://www.habershamga.com/probatecourt.cfm|habersham-county-probate-court|2026-12-11
+Colquitt|Judge Wesley J. Lewis|Jennifer Blakley|(229) 616-7415||colquitt-county-probate-court|2026-12-11
+Thomas|Judge Josh Smith||(229) 225-4116|https://thomascountyboc.org/probate-court|thomas-county-probate-court|2026-12-11
+Polk|Judge Robert E. Brooks Jr.|Shayne Green|(770) 749-2128|https://www.polkga.org/probate-court|polk-county-probate-court|2026-12-11
+Oconee|Judge Mike Hunsinger|Ginny King|(706) 769-3936|https://www.oconeecounty.com/311/Probate-Court|oconee-county-probate-court|2026-12-11
+Coffee|Judge Beverly Johns|Yesica Arias|(912) 384-5213|https://qpublic.net/ga/coffee/index-pc.html|coffee-county-probate-court|2026-12-11
+Baldwin|Judge Todd Blackwell|Corchetta Bell|(478) 445-4791|https://www.baldwincountyga.com/courts-probate|baldwin-county-probate-court|2026-12-11
+Tift|Judge Suzanne Carter Johnson|Rhonda Green|(229) 386-7914|http://www.tiftcounty.org/government/courts/probate_court.php|tift-county-probate-court|2026-12-11
+Murray|Judge John Waters|Cintya Torres|(706) 695-3812|https://www.murraycountyga.org/95/Probate-Court|murray-county-probate-court|2026-12-11
+Harris|Judge Thomas Lakes||(706) 628-5038|https://harrisprobate.com/|harris-county-probate-court|2026-12-11
+Pickens|Judge David W. Lindsey|Stephanie Duncan|(706) 253-8755|https://pickensgacourts.org/probate-court-judges-and-clerks/|pickens-county-probate-court|2026-12-11
+Ware|Judge Janet Thrift|Tonya Carter|(912) 287-4315|http://www.warecounty.com/ProbateCourt.aspx|ware-county-probate-court|2026-12-11
+Lumpkin|Judge Michael A. Chastain|Shelley Wilson|(706) 864-3847|https://www.lumpkincounty.gov/218/Probate-Court|lumpkin-county-probate-court|2026-12-11
+Dawson|Judge Jennifer Burt|Tammy Chester|(706) 344-3580|https://www.dawsoncounty.org/courts/page/dawson-county-probate-court|dawson-county-probate-court|2026-12-11
+Lee|Judge Melanie Rathel|Donna Brady|(229) 759-6005|http://www.lee.ga.us/courts/probate.html|lee-county-probate-court|2026-12-11
+Gilmer|Judge Scott C. Chastain|Tracey Teague|(706) 635-4763|https://gilmercounty-ga.gov/probate-judge/|gilmer-county-probate-court|2026-12-11
+Haralson|Judge J. Edward Hulsey, Jr.||(770) 646-2008|https://www.haralsoncountyga.gov/probate-court.cfm|haralson-county-probate-court|2026-12-11
+Madison|Judge Cody Cross|Jill Wright|(706) 795-6365|https://madisoncountyprobatecourtga.us|madison-county-probate-court|2026-12-11
+Wayne|Judge Hope Cunningham||(912) 427-5940|https://www.waynecountyga.us/department/division.php?structureid=39|wayne-county-probate-court|2026-12-11
+Monroe|Judge Donna S. Robins|Kristen Richardson|(478) 994-7036|https://www.monroecoga.org|monroe-county-probate-court|2026-12-11
+Peach|Judge Kimberly A. Wilson|Katrina Corbin|(478) 825-2313|https://www.peachcounty.net/probate-court.cfm|peach-county-probate-court|2026-12-11
+White|Judge Don Ferguson||(706) 865-4141|https://www.whitecountyga.gov/probate-court|white-county-probate-court|2026-12-11
+Decatur|Judge Eric Landon Gay||(229) 248-3016|https://www.decaturcountyga.gov/departments-agencies/departments-agenciesprobatecourt/|decatur-county-probate-court|2026-12-11
+Jones|Judge Lewis Patterson|Amanda Leslie|(478) 986-6668|https://www.jonescountyga.org/probate-court/|jones-county-probate-court|2026-12-11
+Sumter|Judge Stephanie Bennett|Amethyst Hodges|(229) 928-4551|https://www.sumtercountyga.us/102/Probate-Court|sumter-county-probate-court|2026-12-11
+Hart|Judge Merry Kirk|Nancy Stewart|(706) 376-2565|http://www.hartcountyga.gov/probate.html|hart-county-probate-court|2026-12-11
+Upson|Judge Muffin Gibson||(706) 647-7015|https://www.upsoncountyga.org/183/Probate-Court|upson-county-probate-court|2026-12-11
+Union|Judge Kristin Stanley||(706) 439-6006|http://www.unioncountyga.gov/courts/probate-court/|union-county-probate-court|2026-12-11
+Stephens|Judge Christopher Stephens|Cindy Simmons|(706) 886-2828|https://stephenscountyga.gov/probate-court/|stephens-county-probate-court|2026-12-11
+Toombs|Judge Tina S. Lindsey||(912) 526-8696|https://www.toombscountyga.gov/probate-court/|toombs-county-probate-court|2026-12-11
+Butts|Judge Elizabeth H. Biles||(770) 775-8204|https://buttscountyga.com/courts/probate-court/|butts-county-probate-court|2026-12-11
+Grady|Judge Denise Maddox||(229) 377-4621||grady-county-probate-court|2026-12-11
+Fannin|Judge R. Scott Kiker|Jennifer Falls|(706) 632-3011|https://www.fannincountyga.com/probate-court/|fannin-county-probate-court|2026-12-11
+Franklin|Judge Ken Eavenson|Stacey Stevens|(706) 384-2403|https://www.franklincountyga.gov/probate-court|franklin-county-probate-court|2026-12-11
+Chattooga|Judge Gary Woods|Rebecca Duke|(706) 857-0709|https://chattoogacounty.org/204/Probate-Court|chattooga-county-probate-court|2026-12-11
+Burke|Judge Ashley Moore, Jr.|Nicole Dykes|(706) 554-3000|https://burkecounty-ga.gov/departments/probate-court|burke-county-probate-court|2026-12-11
+Tattnall|Judge Tara Finnerty||(912) 557-6719|https://www.tattnallcountyga.com/probate-court.cfm|tattnall-county-probate-court|2026-12-11
+Putnam|Judge Brandy Huskins|Lisa McMillan|(706) 485-5476|http://www.putnamprobate.com/|putnam-county-probate-court|2026-12-11
+Emanuel|Judge Chase Sherrod||(478) 237-7091|https://www.emanuelco-ga.gov/170/Probate-Court|emanuel-county-probate-court|2026-12-11
+Morgan|Judge Charles Wesley Merritt, Jr.||(706) 343-6500|https://www.morganga.org/219/Probate-Court|morgan-county-probate-court|2026-12-11
+McDuffie|Judge Valerie A. Burley|Lora Hadden|(706) 595-2114|https://www.thomson-mcduffie.gov/courts-probate|mcduffie-county-probate-court|2026-12-11
+Long|Judge Teresa L. Odum|Tonda L. Bierly|(912) 545-2131|https://sites.google.com/site/longcountyprobatecourt/|long-county-probate-court|2026-12-11
+Meriwether|Judge John D. Rasnick|Shannon Neely|(706) 672-4952||meriwether-county-probate-court|2026-12-11
+Greene|Judge Russell Wall|Donna Sidwell|(706) 453-3346|https://www.greenecountyga.gov/356/Probate-Court|greene-county-probate-court|2026-12-11
+Banks|Judge Cameron Boswell|Vicki Dalton|(706) 677-6250|https://www.bankscountyga.org/probate-court|banks-county-probate-court|2026-12-11
+Pike|Judge Ginny Blakeney|Sandy Mitchell|(770) 567-8734|https://pikeprobatecourt.com/|pike-county-probate-court|2026-12-11
+Elbert|Judge Stephanie Perry Hewell|Cindie Floyd|(706) 283-2016|http://www.elbertga.us/probate-court.html|elbert-county-probate-court|2026-12-11
+Dodge|Judge Al McCranie|Kay Collins|(478) 374-3775||dodge-county-probate-court|2026-12-11
+Washington|Judge Russell A. Sheppard|Shelia Evans|(478) 552-3304|https://washingtoncountyga.gov/departments/probate-judge/|washington-county-probate-court|2026-12-11
+Appling|Judge Gretchen Bailey|Ashley Griffis|(912) 367-8114||appling-county-probate-court|2026-12-11
+Brantley|Judge Jonathan McMillian|Alli Brooks|(912) 462-5192||brantley-county-probate-court|2026-12-11
+Pierce|Judge Moye Howard|Michelle Deal|(912) 449-2029|https://piercecountyga.gov/probate-court/|pierce-county-probate-court|2026-12-11
+Mitchell|Judge Serless West-Robinson||(229) 336-2015|https://www.mitchellcountyga.net/probatecourt.html|mitchell-county-probate-court|2026-12-11
+Worth|Judge Virginia Acord||(229) 776-8207|https://www.worthcountyboc.com/probate|worth-county-probate-court|2026-12-11
+Crisp|Judge Amber Roberts||(229) 271-4731|https://crispcounty.com/probate-court|crisp-county-probate-court|2026-12-11
+Berrien|Judge Christina S. Allen||(229) 686-5213|https://berriencountygeorgia.com/?page_id=36|berrien-county-probate-court|2026-12-11
+Oglethorpe|Judge Kayla Grier||(706) 743-5350|https://www.oglethorpecountyga.gov/probate-court|oglethorpe-county-probate-court|2026-12-11
+Cook|Judge Chase Daughtrey|Gail White|(229) 896-3941|https://cookcountyprobatecourt.com/|cook-county-probate-court|2026-12-11
+Rabun|Judge Savannah Dixon||(706) 782-3614|https://rabuncounty.ga.gov/probatecourt|rabun-county-probate-court|2026-12-11
+Ben Hill|Judge Melinda M. Stembridge||(229) 922-0246|https://www.benhillcounty-ga.gov/business-directory/wpbdp_tag/probate-court/|ben-hill-county-probate-court|2026-12-11
+Dade|Judge Kerri Carter|Lynn Buffington|(706) 657-4414|https://www.dadecounty-ga.gov/164/Probate-Court|dade-county-probate-court|2026-12-11
+Brooks|Judge Kathy Shiver||(229) 263-5567|https://www.brooksprobate.com/|brooks-county-probate-court|2026-12-11
+Jeff Davis|Judge Jason Taylor||(912) 375-6626||jeff-davis-county-probate-court|2026-12-11
+Jefferson|Judge Na'Quella Davis|Yolanda Walden|(478) 625-3258|https://www.jeffersoncountyga.gov/213/Probate-Court|jefferson-county-probate-court|2026-12-11
+Screven|Judge Debbie C. Brown|Vickie Parker|(912) 564-2783||screven-county-probate-court|2026-12-11
+Towns|Judge David Rogers|Karry Berrong|(706) 896-3467|http://www.townscountyga.org/magistrate-probate-judge.html|towns-county-probate-court|2026-12-11
+Charlton|Judge Cheryl McMillan|Marquise Wise|(912) 496-2230|https://charltoncountyga.us/262/Probate-Magistrate-Court|charlton-county-probate-court|2026-12-11
+Bleckley|Judge Jonathan R. Fordham||(478) 934-3204|https://www.bleckleyprobatecourt.com/|bleckley-county-probate-court|2026-12-11
+Crawford|Judge Pamela L. Busbee|Wendy Odom|(478) 836-3313|https://www.crawfordcountyga.org/probate-court/|crawford-county-probate-court|2026-12-11
+McIntosh|Judge Harold A. Webster, III|Dorothy Zorn|(912) 437-4888||mcintosh-county-probate-court|2026-12-11
+Macon|Judge Thomas B. Martin|April Cross|(478) 472-7685||macon-county-probate-court|2026-12-11
+Candler|Judge Tony Thompson||(912) 685-2357|https://www.candlerprobate.org/|candler-county-probate-court|2026-12-11
+Telfair|Judge Michael Wesley||(229) 868-6038||telfair-county-probate-court|2026-12-11
+Bacon|Judge Joe Boatright|Jennifer Cooper|(912) 632-7661||bacon-county-probate-court|2026-12-11
+Evans|Judge Darin McCoy||(912) 739-4080|https://evanscounty.org/courts/probate-court/|evans-county-probate-court|2026-12-11
+Early|Judge Will Caudill||(229) 723-3454||early-county-probate-court|2026-12-11
+Pulaski|Judge Jeffrey W. Jones||(478) 783-2061|https://hawkinsville-pulaski.org/probate-court/|pulaski-county-probate-court|2026-12-11
+Wilkes|Judge Thomas Charping|Becky Blackmon|(706) 678-2523|https://www.wilkescountyga.org/probate-court|wilkes-county-probate-court|2026-12-11
+Johnson|Judge Jennifer Morris||(478) 864-3316|https://www.johnsonco.org/probate|johnson-county-probate-court|2026-12-11
+Seminole|Judge Michael Jon Rogerson||(229) 524-5256||seminole-county-probate-court|2026-12-11
+Irwin|Judge Ronnie L. McCurdy|Ann Kind|(229) 468-5138|https://irwincountyga.com/business-directory/578/probate-court/|irwin-county-probate-court|2026-12-11
+Turner|Judge Penny E. Thomas|Jessica Conley|(229) 567-2151|http://turnercountygeorgia.com/departments/probate.html|turner-county-probate-court|2026-12-11
+Atkinson|Judge Carol Geiger Durrance|Linda Davis|(912) 422-3552|https://atkinsoncounty.org/probate-and-magistrate-court/|atkinson-county-probate-and-magistrate-court|2026-12-11
+Baker|Judge Angela Hendricks|Ruth Baird|(229) 734-3007||baker-county-probate-court|2026-12-11
+Calhoun|Judge Annie Doris Holder|Juanita Dawson|(229) 849-2115||calhoun-county-probate-court|2026-12-11
+Chattahoochee|Judge Joni Goodwin||(706) 989-3603||chattahoochee-county-probate-court|2026-12-11
+Clay|Judge Mia Wallace|Sasha Owens|(229) 768-2445|https://www.claycountyga.net/probate-court-judge|clay-county-probate-court|2026-12-11
+Clinch|Judge Tony Spradley|Casey Pittman|(912) 487-5523|https://clinchcountyga.gov/probate--magistrate-court.html|clinch-county-probate-court|2026-12-11
+Echols|Judge Carlos L. Rodgers|Teri Laseter|(229) 559-7526|https://echolscountyga.com/departments/courts/|echols-county-probate-court|2026-12-11
+Glascock|Judge Johnny Pearson|Kristin Daniel|(706) 598-3242|http://glascockcountyga.com/commissioners/countyoffices/courts/|glascock-county-probate-court|2026-12-11
+Hancock|Judge Sabrina M. Lamar|Aja' Lewis|(706) 444-5746|https://hancockcountyga.gov/probate-court/|hancock-county-probate-court|2026-12-11
+Jenkins|Judge Wanda P. Burke|Gail Chance|(478) 982-5581||jenkins-county-probate-court|2026-12-11
+Lanier|Judge Victoria Jewell||(229) 482-3668|https://laniercountyboc.com/wp/probate-magistrate-courts/|lanier-county-probate-court|2026-12-11
+Lincoln|Judge Leighton Taylor|Callie Edmunds|(706) 359-5528|https://www.lincolncountyga.com/probate-magistrate-court|lincoln-county-probate-court|2026-12-11
+Marion|Judge Heather I. Stuart|Julie Taylor|(229) 649-5542|https://www.marioncountyga.org/by-department/probate-court/|marion-county-probate-court|2026-12-11
+Miller|Judge Joshua L. Suggs|Elexus Miller|(229) 758-4110|http://www.millerprobatemagistrate.com/|miller-county-probate-court|2026-12-11
+Montgomery|Judge Stacie Randolph||(912) 583-2681||montgomery-county-probate-court|2026-12-11
+Quitman|Judge Matthew Self|Julia Floyd|(229) 334-2224|https://www.gqc-ga.org/Default.asp?ID=77&pg=Probate+%2F+Magistrate+Court|quitman-county-probate-court|2026-12-11
+Randolph|Judge Tony C. Thompson|Rachel Bush|(229) 732-2671|https://www.randolphcountyga.com/probate-judge|randolph-county-probate-court|2026-12-11
+Schley|Judge Kevin Devane|Sharon Miller|(229) 937-2905|https://schleycountyga.us/pages/courts|schley-county-probate-court|2026-12-11
+Stewart|Judge Jimmy B. Brazier|Deborah Schroeder|(229) 838-4394||stewart-county-probate-court|2026-12-11
+Talbot|Judge Shatara Powell||(706) 665-8866|https://talbotcountyga.org/content/probate_magistrate.php|talbot-county-probate-court|2026-12-11
+Taliaferro|Judge Geraldine Fulton||(706) 456-2253|https://taliaferrocountyga.org/probate-judge/|taliaferro-county-probate-court|2026-12-11
+Taylor|Judge Jennifer Williams||(478) 862-3357||taylor-county-probate-court|2026-12-11
+Terrell|Judge Carol Speir|Cindy Thomas|(229) 995-5515|https://www.terrellcountycourthouse.com/page2.html|terrell-county-probate-court|2026-12-11
+Treutlen|Judge Tiffany W. McLendon|Jackie Gressinger|(912) 529-4320|https://treutlencountygov.com/probate-magistrate-court/|treutlen-county-probate-court|2026-12-11
+Twiggs|Judge Gary Nobles, Jr.||(478) 945-3390|https://www.twiggscounty.us/probate-court/|twiggs-county-probate-court|2026-12-11
+Warren|Judge Jeremy Rachels|Meree Debeaugrine|(706) 465-2227|https://www.warrencountyga.com/probate-and-magistrate-court.html|warren-county-probate-court|2026-12-11
+Webster|Judge J. H. Bankston|Terri Smith|(229) 828-3615|https://webstercountyga.org/judge/|webster-county-probate-court|2026-12-11
+Wheeler|Judge Jolinda F. Harrelson|Brooke Mancini|(912) 568-7133||wheeler-county-probate-court|2026-12-11
+Wilcox|Judge B. Shawn Rhodes|Melissa Parish|(229) 467-2220|https://www.wilcoxcountygeorgia.com/departments/probate.html|wilcox-county-probate-court|2026-12-11
+Wilkinson|Judge Amanda Holder||(478) 946-2222|https://wilkinsoncounty.net/index.php/probate-court/|wilkinson-county-probate-court|2026-12-11
+Jasper|Judge Andrea W. Brown|Debbie McVey|(706) 468-4903|https://jaspercountyga.org/probate/|jasper-county|2026-12-11
+Lamar|Judge Kathryn B. Martin||(770) 358-5155|https://lamarcountyga.com/?p=797|lamar-county-probate-court|2026-12-11

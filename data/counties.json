@@ -774,7 +774,10 @@
   "legal_organ": "The News Observer (Vienna) (per the Georgia Press Association's 2026 legal organ list; confirm with the court)",
   "legal_organ_source": "https://gapress.org/wp-content/uploads/2026/02/LegalOrganList.pdf",
   "notes": "Not listed in the Council of Probate Court Judges directory when checked. Dooly County's main courthouse is at 105 W Cotton St, Vienna, GA 31092, phone (229) 268-4228 (per the county website); ask for the probate court.",
-  "court_info_source": "https://doolycountyga.gov/contact"
+  "court_info_source": "https://doolycountyga.gov/contact",
+  "judge": "TBD",
+  "chief_clerk": "TBD",
+  "phone": "TBD"
  },
  {
   "county": "Dougherty",
@@ -1248,7 +1251,9 @@
   "website": "http://www.heardcountyga.com/probate.html",
   "address": "215 East Court Square, Room 3, Franklin, GA 30217 (mailing: PO Box 478)",
   "court_info_source": "https://www.courtreference.com/courts/7117/probate-court-of-heard-county",
-  "notes": "Not listed in the Council of Probate Court Judges directory when checked. Phone and address are from a third-party court directory; the judge's name is not yet verified."
+  "notes": "Not listed in the Council of Probate Court Judges directory when checked. Phone and address are from a third-party court directory; the judge's name is not yet verified.",
+  "judge": "TBD",
+  "chief_clerk": "TBD"
  },
  {
   "county": "Henry",
